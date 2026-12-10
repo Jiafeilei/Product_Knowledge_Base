@@ -11,9 +11,7 @@ collected_at: '2026-11-07T03:17:31+08:00'
 status: unverified
 confidence: 0.95
 specifications:
-  Weight:
-    value: 17.7
-    unit: g
+  Weight: 200g
   Frame: Air65 II
   Antenna: Copper pipe
   Wheelbase:

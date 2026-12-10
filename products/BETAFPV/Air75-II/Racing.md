@@ -12,7 +12,7 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
-  Weight: 20.2g
+  Weight: 220g
   Antenna: Whip
   Frame: Air75 II
   Wheelbase: 75mm
