@@ -1,5 +1,6 @@
 ---
 product_id: 7HqPCzcNlirH5xFHch
+sku_code: RC1-7
 brand: BETAFPV
 model: Air75 II
 variant: Racing
@@ -27,16 +28,6 @@ specifications:
   Flight Time (with LAVA II 1S 480mAh Batt): '6:50'
   Battery Connector: BT2.0 U Cable Pigtail
   Recommended Battery: LAVA II 1S 480mAh/580mAh
-skus:
-- sku_code: 7HqPCzcNlirH5xFHch-01
-  attributes:
-    Propulsion System: Champion
-- sku_code: 7HqPCzcNlirH5xFHch-02
-  attributes:
-    Propulsion System: Racing
-- sku_code: 7HqPCzcNlirH5xFHch-03
-  attributes:
-    Propulsion System: Freestyle
 sources:
 - type: official
   url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
