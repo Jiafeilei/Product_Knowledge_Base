@@ -12,11 +12,8 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
-  Weight: 200g
-  Length: 83mm 
-  Width: 83mm
-  Height: 32mm
-  Antenna: Whip
+  Weight: 20.9g
+  Antenna: Copper pipe
   Frame: Air75 II
   Wheelbase: 75mm
   Canopy: Air II Canopy
@@ -26,9 +23,9 @@ specifications:
   RX: Onboard Serial ELRS 2.4G
   Camera: C03
   Props: GF 1614 3-B
-  Motors: Champion 0802 (28000KV) - dual-ball bearings
-  Motor Connection: Soldering
-  Flight Time (with LAVA II 1S 480mAh Batt): '6:50'
+  Motors: Racing 0802 (25000KV) - brass bushings
+  Motor Connection: JST1.25 3Pin connector
+  Flight Time (with LAVA II 1S 480mAh Batt): '7:00'
   Battery Connector: BT2.0 U Cable Pigtail
   Recommended Battery: LAVA II 1S 480mAh/580mAh
 sources:
@@ -44,6 +41,33 @@ tags:
 
 # BETAFPV Air75 II Racing
 
+## 产品介绍
+
+The BETAFPV Air75 II Racing is a lightweight 75mm 1S FPV racing whoop designed for sharp throttle response and agile control on technical race courses. It features Racing 0802 25000KV motors with brass bushings and JST1.25 3Pin connectors, GF 1614 3-B props, and the Matrix 1S 5IN1 II flight controller with a 12A ESC. Its 20.9g weight and approximately 7:00 flight time are specified for the Racing configuration.
+
+**Firmware compatibility note:** Due to IMU component substitutions, BETAFPV provides compatible firmware for ICM42622, BMI270, and LSM6DSK320X where applicable. Do not flash generic Betaflight firmware without checking the board's IMU and BETAFPV's supported firmware.
+
+## 技术参数
+
+| Parameter | Racing |
+|---|---|
+| Weight | 20.9g |
+| Antenna | Copper pipe |
+| Frame | Air75 II |
+| Wheelbase | 75mm |
+| Canopy | Air II Canopy |
+| FC | Matrix 1S 5IN1 II |
+| ESC | 1S 12A (18A peak) |
+| VTX | Onboard 5.8G 25mW–400mW |
+| RX | Onboard Serial ELRS 2.4G |
+| Camera | C03 |
+| Props | GF 1614 3-B |
+| Motors | Racing 0802 25000KV, brass bushings |
+| Motor Connection | JST1.25 3Pin connector |
+| Flight Time (LAVA II 1S 480mAh) | 7:00 |
+| Battery Connector | BT2.0 U Cable Pigtail |
+| Recommended Battery | LAVA II 1S 480mAh / 580mAh |
+
 ### Recommended Parts
 
 - Radio Transmitter: LiteRadio 3, LiteRadio 2 SE
@@ -54,7 +78,7 @@ tags:
 
 - Props: GF 1614 3-B Props
 
-- Motor: 0802 Brushless Motors (2026)
+- Motor: Racing 0802 Brushless Motors (2026), 25000KV, brass bushings, JST1.25 3Pin connector
 
 - Frame: Air75 II Frame
 
@@ -67,7 +91,7 @@ tags:
 
 ### Package
 
-- 1 * Air75 II Brushless Whoop Quadcopter | Champion/Racing/Freestyle
+- 1 * Air75 II Brushless Whoop Quadcopter Racing
 
 - 4 * GF 1614 3-B Props
 
@@ -84,3 +108,7 @@ tags:
 - 1 * Type-C to SH1.0 Adapter Board
 
 - 1 * SH1.0-4Pin Adapter Cable
+
+## 官方资料
+
+https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
