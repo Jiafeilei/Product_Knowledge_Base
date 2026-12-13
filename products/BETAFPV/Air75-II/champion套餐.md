@@ -13,6 +13,9 @@ collected_by: workbuddy
 confidence: 0.6
 specifications:
   Weight: 450g
+  Length: 160mm 
+  Width: 160mm
+  Height: 50mm
   Antenna: Whip
   Frame: Air75 II
   Wheelbase: 75mm
