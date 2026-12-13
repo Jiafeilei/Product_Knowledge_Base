@@ -17,7 +17,7 @@
     "max_cost_cny": 800,
     "allowed_categories": [],
     "allowed_skus": [],
-    "blocked_skus": ["RC1-1"]
+    "blocked_skus": []
   },
   "shops": {}
 }
