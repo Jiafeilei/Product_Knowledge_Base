@@ -1,6 +1,6 @@
 ---
 product_id: 7HqPCzcNlirH5xFHch
-sku_code: 7HqPCzcNlirH5xFHch-01
+sku_code: RC1-8
 brand: BETAFPV
 model: Air75 II
 variant: Champion
@@ -54,10 +54,6 @@ Betaflight has not yet released official firmwares compatible with some of the I
 - Three Performance-Tuned Versions: Choose the setup that fits your style.
 
 - Champion: Max-power 0802 28000KV motors & GF 1614 3-B Props for pro racing.
-
-- Racing: 0802 25000KV motors & GF 1614 3-B Props for razor-sharp throttle response on technical courses.
-
-- Freestyle: 0802 22000KV motors & GF 1614 3-B Props for smooth, efficient, and cinematic flying.
 
 - 0802 Brushless Motors (2026): Feature a revolutionary 0.1mm stator core, specific magnetic and winding designs for Champion, Racing and Freestyle versions.
 
