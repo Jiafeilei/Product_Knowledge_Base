@@ -13,6 +13,8 @@ collected_by: workbuddy
 confidence: 0.6
 specifications:
   Weight: 20.9g
+  Packaging Weight: 100g
+  Shipping Package Weight: 120.9g
   Antenna: Copper pipe
   Frame: Air75 II
   Wheelbase: 75mm
@@ -51,7 +53,9 @@ The BETAFPV Air75 II Racing is a lightweight 75mm 1S FPV racing whoop designed f
 
 | Parameter | Racing |
 |---|---|
-| Weight | 20.9g |
+| Net Weight | 20.9g |
+| Packaging Weight (standard allowance) | 100g |
+| Shipping Package Weight (estimated) | 120.9g |
 | Antenna | Copper pipe |
 | Frame | Air75 II |
 | Wheelbase | 75mm |
