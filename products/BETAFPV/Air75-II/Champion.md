@@ -43,7 +43,7 @@ tags:
 
 ## 产品介绍
 
-Engineered for the next generation of 1S performance, the Air75 II redefines the balance of power and resilience. At its core, a specialized propulsion system offers three distinct configurations—Champion, Racing, and Freestyle—each tuned with specific motor and propeller combinations for optimized thrust, response, and control. This precision-tuned power is matched by a rugged, purpose-built design, featuring the durable Matrix 5IN1 II Flight Controller with a high-output 12A ESC and a reinforced frame & canopy crafted to withstand repeated impacts. Built to deliver relentless performance in every flying style, the Air75 II is the ultralight whoop that doesn’t hold back.
+The Air75 II Champion is an ultralight 1S brushless whoop designed for competitive FPV racing. It combines Champion 0802 28000KV dual-ball bearing motors and GF 1614 3-B propellers with the Matrix 1S 5IN1 II flight controller, a 12A ESC, and a reinforced frame and canopy.
 
 Note: Due to the shortage of IMU chip ICM42688, BETAFPV team has found new IMU chips including ICM42622, BMI270, and LSM6DSK320X, and built compatible firmwares. Extensive testing confirms they all meet our strict quality standards.
 
@@ -51,11 +51,9 @@ Betaflight has not yet released official firmwares compatible with some of the I
 
 ### Bullet Points
 
-- Three Performance-Tuned Versions: Choose the setup that fits your style.
-
 - Champion: Max-power 0802 28000KV motors & GF 1614 3-B Props for pro racing.
 
-- 0802 Brushless Motors (2026): Feature a revolutionary 0.1mm stator core, specific magnetic and winding designs for Champion, Racing and Freestyle versions.
+- 0802 Brushless Motors (2026): Feature a revolutionary 0.1mm stator core, a magnetic and winding design tuned for Champion performance.
 
 - Matrix 5IN1 II FC: Features a robust 12A continuous ESC, 3-point mounting, and a 1.0mm thickened PCB for superior power and resilience.
 
@@ -63,15 +61,13 @@ Betaflight has not yet released official firmwares compatible with some of the I
 
 - Air75 II Frame: Its optimized ducts, connecting braces, and PP blend ensure stable, reliable flights.
 
-- Lightweight & Flight Time: An ultra-lightweight design achieves up to 7:30 flight time with the LAVA II 1S 480mAh battery.
+- Lightweight & Flight Time: An ultra-lightweight design achieves a flight time of 6:50 with the LAVA II 1S 480mAh battery.
 
-### Specifications
+### Champion Propulsion System
 
-### Three Propulsion Systems
+The Champion propulsion system combines 0802 brushless motors featuring a 0.1mm stator core with GF 1614 3-blade props and the Matrix 1S 5IN1 II Flight Controller with a 12A continuous (18A peak) ESC.
 
-The Air75 II expands its lineup with three distinct performance profiles: Champion, Racing, and Freestyle. Each version is powered by new 0802 brushless motors, featuring an industry-first 0.1mm stator core, specific magnetic and winding designs for superior efficiency and power. Combined with the new GF 1614 3-blade props and driven by the high-output Matrix 1S 5IN1 II Flight Controller—with a 12A continuous (18A peak) ESC—this system is built to reliably meet extreme current demands.
-
-The Champion is equipped with dual‑ball bearing Champion 0802 Motors (28000KV) for maximum power, achieving an exceptional 7.1:1 thrust‑to‑weight ratio for explosive acceleration and track dominance. The Racing features Racing 0802 Motors (25000KV) tuned for razor‑sharp throttle response and agility on technical courses. The Freestyle utilizes Freestyle 0802 Motors (22000KV) optimized for smooth control, superior low‑end torque, and efficient, fluid flying.
+The Champion is equipped with dual‑ball bearing Champion 0802 Motors (28000KV) for maximum power, achieving an exceptional 7.1:1 thrust‑to‑weight ratio for explosive acceleration and track dominance.
 
 ### Durability
 
@@ -81,7 +77,7 @@ The Matrix 1S 5IN1 II FC employs a 3-point mounting system that creates cushioni
 
 ### New Canopy & Frame
 
-Every version is built on the same foundation: the Air II Canopy and the Air75 II Frame, featuring strategic reinforcements and upgraded materials. This combination ensures consistent durability and reliable performance in every flight.
+The Champion is built with the Air II Canopy and the Air75 II Frame, featuring strategic reinforcements and upgraded materials. This combination ensures consistent durability and reliable performance in every flight.
 
 ### Community Feedback
 
@@ -95,15 +91,13 @@ To develop an effective solution, our R&D team evaluated multiple design approac
 
 Each unit was accelerated 5 meters in a straight line at level flight throttle and crashed horizontally into a wall. Image transmission, OSD, and receiver signals were monitored after each impact. The test concluded after 20 crashes or upon observed failure.
 
-- Test Results:
-
 - The Engineering Solution:
 
 The data was conclusive: removing the front rubber grommet dramatically reduced stress transfer to the flight controller, lowering the risk of crash-related FC damage by approximately 80%, with negligible impact on flight performance. We took this further in the Air75 II by fully integrating a 3-point mounting system. When combined with the new Matrix 1S 5IN1 II’s 1.0mm thickened PCB and internal reinforcements, the result is a significantly more resilient whoop.
 
 ### Precision-Tuned Flying Experience
 
-Every component, from the motor and propeller combination to the flight controller parameters, is meticulously calibrated for each version. This results in three distinct flying characters: the smooth, efficient Freestyle, the razor-sharp Racing, and the max-power Champion—ensuring an optimized experience for every pilot and environment.
+The Champion motor and propeller combination and flight controller parameters are tuned for maximum power and rapid acceleration.
 
 ### Recommended Parts
 
@@ -115,7 +109,7 @@ Every component, from the motor and propeller combination to the flight controll
 
 - Props: GF 1614 3-B Props
 
-- Motor: 0802 Brushless Motors (2026)
+- Motor: Champion 0802 Brushless Motors (2026), 28000KV, dual-ball bearings
 
 - Frame: Air75 II Frame
 
@@ -151,24 +145,24 @@ Every component, from the motor and propeller combination to the flight controll
 
 ## 技术参数
 
-| Champion | Racing | Freestyle |  |
-|---|---|---|---|
-| Weight | 20.2g | 20.9g | 21.3g |
-| Antenna | Whip | Copper pipe |  |
-| Frame | Air75 II |  |  |
-| Wheelbase | 75mm |  |  |
-| Canopy | Air II Canopy |  |  |
-| FC | Matrix 1S 5IN1 II |  |  |
-| ESC | 1S 12A |  |  |
-| VTX | Onboard 5.8G 25mw~400mw |  |  |
-| RX | Onboard Serial ELRS 2.4G |  |  |
-| Camera | C03 |  |  |
-| Props | GF 1614 3-B |  |  |
-| Motors | Champion 0802 (28000KV) - dual-ball bearings | Racing 0802 (25000KV) - brass bushings | Freestyle 0802 (22000KV) - brass bushings |
-| Motor Connection | Soldering | JST1.25 3Pin connector | JST1.25 3Pin connector |
-| Flight Time (with LAVA II 1S 480mAh Batt) | 6:50 | 7:00 | 7:30 |
-| Battery Connector | BT2.0 U Cable Pigtail |  |  |
-| Recommended Battery | LAVA II 1S 480mAh/580mAh |  |  |
+| Parameter | Champion |
+|---|---|
+| Weight | 20.2g |
+| Antenna | Whip |
+| Frame | Air75 II |
+| Wheelbase | 75mm |
+| Canopy | Air II Canopy |
+| FC | Matrix 1S 5IN1 II |
+| ESC | 1S 12A |
+| VTX | Onboard 5.8G 25mw~400mw |
+| RX | Onboard Serial ELRS 2.4G |
+| Camera | C03 |
+| Props | GF 1614 3-B |
+| Motors | Champion 0802 (28000KV) - dual-ball bearings |
+| Motor Connection | Soldering |
+| Flight Time (with LAVA II 1S 480mAh Batt) | 6:50 |
+| Battery Connector | BT2.0 U Cable Pigtail |
+| Recommended Battery | LAVA II 1S 480mAh/580mAh |
 
 ## 官方资料
 
