@@ -1,0 +1,23 @@
+{
+  "_readme": "飞书 WB 上架约束。改完 push 到 GitHub main 即可生效（webhook 秒级同步 + 每次上架前实时 git 拉取）。",
+  "_semantics": {
+    "空数组 []": "该规则不生效（不限制）",
+    "null 或省略": "店铺级继承 global 的同名字段",
+    "店铺键": "填店铺别名（忽略下划线与空格）或店铺 id（wildberries-xxxx）均可"
+  },
+  "_fields": {
+    "min_price_cny": "售价下限（CNY），低于此值拒绝上架",
+    "max_cost_cny": "采购成本上限（CNY），高于此值拒绝上架",
+    "allowed_categories": "允许的 WB subjectID 列表，空 = 不限",
+    "allowed_skus": "只允许上架的 SKU 列表，空 = 不限",
+    "blocked_skus": "禁止上架的 SKU 列表"
+  },
+  "global": {
+    "min_price_cny": 500,
+    "max_cost_cny": 800,
+    "allowed_categories": [],
+    "allowed_skus": [],
+    "blocked_skus": []
+  },
+  "shops": {}
+}
