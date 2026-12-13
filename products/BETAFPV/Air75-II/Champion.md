@@ -13,6 +13,8 @@ collected_by: workbuddy
 confidence: 0.6
 specifications:
   Weight: 20.2g
+  Packaging Weight: 100g
+  Shipping Package Weight: 120.2g
   Antenna: Whip
   Frame: Air75 II
   Wheelbase: 75mm
@@ -147,7 +149,9 @@ The Champion motor and propeller combination and flight controller parameters ar
 
 | Parameter | Champion |
 |---|---|
-| Weight | 20.2g |
+| Net Weight | 20.2g |
+| Packaging Weight (standard allowance) | 100g |
+| Shipping Package Weight (estimated) | 120.2g |
 | Antenna | Whip |
 | Frame | Air75 II |
 | Wheelbase | 75mm |
