@@ -19,5 +19,19 @@
     "allowed_skus": [],
     "blocked_skus": []
   },
+  "content_rules": {
+    "_readme": "文本字段违禁词。作用于上架/更新的标题、描述、特征值（标签）。strip=自动删除后继续上架；block=命中即拒。",
+    "action": "strip",
+    "forbidden_terms": [
+      {
+        "term": "BETAFPV",
+        "variants": ["Beta FPV", "Beta-FPV", "БЕТАФПВ", "Бета ФПВ", "Бета-ФПВ"]
+      },
+      {
+        "term": "FPV",
+        "variants": ["ФПВ"]
+      }
+    ]
+  },
   "shops": {}
 }
