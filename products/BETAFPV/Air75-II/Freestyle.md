@@ -12,6 +12,8 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
+  Shipping Package Dimensions: 13 × 13 × 7 cm
+  Shipping Package Weight: 200g
   Weight: 20.2g
   Antenna: Whip
   Frame: Air75 II
@@ -193,6 +195,11 @@ Every component, from the motor and propeller combination to the flight controll
 | Flight Time (with LAVA II 1S 480mAh Batt) | 6:50 | 7:00 | 7:30 |
 | Battery Connector | BT2.0 U Cable Pigtail |  |  |
 | Recommended Battery | LAVA II 1S 480mAh/580mAh |  |  |
+
+### Freestyle 包装信息
+
+- 包装尺寸（长 × 宽 × 高）：13 × 13 × 7 cm
+- 包装重量（含产品）：200 g
 
 ## 官方资料
 
