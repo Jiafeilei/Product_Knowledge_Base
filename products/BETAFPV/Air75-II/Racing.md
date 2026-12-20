@@ -9,14 +9,11 @@ source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
-collected_by: workbuddy
 confidence: 0.6
 specifications:
-  Weight: 21g
-  Length: 83mm 
-  Width: 83mm
-  Height: 32mm
-  Packaging Weight: 100g
+  Length: 130mm 
+  Width: 130mm
+  Height: 70mm
   Shipping Package Weight: 200g
   Antenna: Copper pipe
   Frame: Air75 II
