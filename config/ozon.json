@@ -22,7 +22,10 @@
   "title_replacements": {
     "Freestyle": "Фристайл",
     "Racing": "Гоночный",
-    "II": "2"
+    "II": "2",
+    "Hurricane": "Харрикейн",
+    "V2": "2",
+    "PC": "ПК"
   },
   "forbidden_terms_extra": [
     {
