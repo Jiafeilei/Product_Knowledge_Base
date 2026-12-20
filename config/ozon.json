@@ -27,6 +27,9 @@
     "V2": "2",
     "PC": "ПК"
   },
+  "allowed_latin_terms": ["GEMFAN"],
+  "include_brand_in_title": true,
+  "include_brand_in_description": true,
   "forbidden_terms_extra": [
     {
       "term": "无人机",
