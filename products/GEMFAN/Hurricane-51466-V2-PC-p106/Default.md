@@ -1,5 +1,6 @@
 ---
 product_id: icQamkMAJZydGHhsvh
+sku_code: RC4-55
 brand: GEMFAN
 model: Hurricane 51466 V2 三叶-PC
 variant: Default
@@ -11,10 +12,6 @@ category: 5"
 collected_by: workbuddy
 confidence: 0.6
 specifications: {}
-skus:
-- sku_code: icQamkMAJZydGHhsvh-01
-  attributes:
-    Version: Default
 sources:
 - type: official
   url: https://www.gemfanhobby.net/product-item-106.html
