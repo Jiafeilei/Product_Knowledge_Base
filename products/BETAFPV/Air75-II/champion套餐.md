@@ -12,10 +12,10 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
-  Weight: 450g
-  Length: 160mm 
-  Width: 160mm
-  Height: 50mm
+  Length: 200mm 
+  Width: 130mm
+  Height: 70mm
+  Shipping Package Weight: 450g
   Antenna: Whip
   Frame: Air75 II
   Wheelbase: 75mm
