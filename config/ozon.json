@@ -31,7 +31,10 @@
   "include_brand_in_title": true,
   "include_brand_in_description": true,
   "generate_barcode": true,
+  "batch_number_mode": "brand_model",
   "batch_number": "2026",
+  "hashtags_enabled": true,
+  "annotation_enabled": true,
   "country_of_origin": "Китай",
   "model_name_value": "sku",
   "color_map": {
