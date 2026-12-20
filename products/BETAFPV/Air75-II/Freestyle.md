@@ -12,7 +12,9 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
-  Shipping Package Dimensions: 13 × 13 × 7 cm
+  Length: 130mm 
+  Width: 130mm
+  Height: 70mm
   Shipping Package Weight: 200g
   Weight: 20.2g
   Antenna: Whip
