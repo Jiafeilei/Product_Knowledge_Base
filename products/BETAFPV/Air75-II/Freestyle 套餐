@@ -16,7 +16,6 @@ specifications:
   Width: 130mm
   Height: 70mm
   Shipping Package Weight: 450g
-  Antenna: Whip
   Frame: Air75 II
   Wheelbase: 75mm
   Canopy: Air II Canopy
@@ -31,7 +30,6 @@ specifications:
   Flight Time (with LAVA II 1S 480mAh Batt): '6:50'
   Battery Connector: BT2.0 U Cable Pigtail
   Recommended Battery: LAVA II 1S 480mAh/580mAh
-
 sources:
 - type: official
   url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
@@ -43,7 +41,7 @@ tags:
 - recommendation
 ---
 
-# BETAFPV Air75 II Freestyle
+BETAFPV Air75 II Freestyle
 
 ## 产品介绍
 
