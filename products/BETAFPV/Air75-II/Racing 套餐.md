@@ -13,7 +13,6 @@ collected_by: workbuddy
 confidence: 0.6
 specifications:
   Weight: 20.9g
-  Dimensions Scope: Shipping package (RC1-12)
   Length: 200mm
   Width: 130mm
   Height: 70mm
