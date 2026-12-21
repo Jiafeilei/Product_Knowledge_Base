@@ -3,8 +3,8 @@ product_id: 7HqPCzcNlirH5xFHch
 sku_code: RC1-13
 brand: BETAFPV
 model: Air75 II
-variant: Champion
-source_url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
+variant: Champion Bundle
+source_url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter?variant=43035827011718
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
@@ -12,18 +12,24 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
-  Length: 200mm 
+  Weight: 20.2g
+  Length: 200mm
   Width: 130mm
   Height: 70mm
+  Shipping Package Dimensions: 200 × 130 × 70 mm
   Shipping Package Weight: 450g
+  Included Charger: HexaCharger 1S (Standard, 24W)
+  Charger Quantity: 1
+  Included Battery: LAVA II 1S 480mAh 95C LiHV BT2.0
+  Battery Quantity: 4
   Antenna: Whip
   Frame: Air75 II
   Wheelbase: 75mm
   Canopy: Air II Canopy
   FC: Matrix 1S 5IN1 II
-  ESC: 1S 12A
-  VTX: Onboard 5.8G 25mw~400mw
-  RX: Onboard Serial ELRS 2.4G
+  ESC: 1S 12A (18A peak)
+  VTX: Onboard 5.8GHz 25–400mW
+  RX: Onboard Serial ELRS 2.4GHz
   Camera: C03
   Props: GF 1614 3-B
   Motors: Champion 0802 (28000KV) - dual-ball bearings
@@ -31,9 +37,18 @@ specifications:
   Flight Time (with LAVA II 1S 480mAh Batt): '6:50'
   Battery Connector: BT2.0 U Cable Pigtail
   Recommended Battery: LAVA II 1S 480mAh/580mAh
+skus:
+- sku_code: RC1-13
+  attributes:
+    Propulsion System: Champion
+    Package: Air75 II Champion + HexaCharger 1S (Standard) + 4 × LAVA II 1S 480mAh
 sources:
 - type: official
-  url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
+  url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter?variant=43035827011718
+- type: official
+  url: https://betafpv.com/products/hexacharger-1s-charger
+- type: official
+  url: https://betafpv.com/products/lava-ii-1s-battery
 images: []
 tags:
 - air whoop
@@ -42,141 +57,72 @@ tags:
 - recommendation
 ---
 
-# BETAFPV Air75 II Champion
+# BETAFPV Air75 II Champion 套餐（RC1-13）
 
 ## 产品介绍
 
-Engineered for the next generation of 1S performance, the Air75 II redefines the balance of power and resilience. At its core, a specialized propulsion system offers three distinct configurations—Champion, Racing, and Freestyle—each tuned with specific motor and propeller combinations for optimized thrust, response, and control. This precision-tuned power is matched by a rugged, purpose-built design, featuring the durable Matrix 5IN1 II Flight Controller with a high-output 12A ESC and a reinforced frame & canopy crafted to withstand repeated impacts. Built to deliver relentless performance in every flying style, the Air75 II is the ultralight whoop that doesn’t hold back.
+本店套餐包含 Air75 II Champion 原厂标配一套、HexaCharger 1S 标准版充电器 1 台和 LAVA II 1S 480mAh 电池 4 块。
 
-Note: Due to the shortage of IMU chip ICM42688, BETAFPV team has found new IMU chips including ICM42622, BMI270, and LSM6DSK320X, and built compatible firmwares. Extensive testing confirms they all meet our strict quality standards.
+店铺套餐货号为 `RC1-13`，其中的 Champion 单机对应 BETAFPV 原厂货号 `01010050_1`。
 
-Betaflight has not yet released official firmwares compatible with some of the IMU chips, so please do not flash the official Betaflight firmware and pay attention to future support updates.
-
-### Bullet Points
-
-- Three Performance-Tuned Versions: Choose the setup that fits your style.
-
-- Champion: Max-power 0802 28000KV motors & GF 1614 3-B Props for pro racing.
-
-- Racing: 0802 25000KV motors & GF 1614 3-B Props for razor-sharp throttle response on technical courses.
-
-- Freestyle: 0802 22000KV motors & GF 1614 3-B Props for smooth, efficient, and cinematic flying.
-
-- 0802 Brushless Motors (2026): Feature a revolutionary 0.1mm stator core, specific magnetic and winding designs for Champion, Racing and Freestyle versions.
-
-- Matrix 5IN1 II FC: Features a robust 12A continuous ESC, 3-point mounting, and a 1.0mm thickened PCB for superior power and resilience.
-
-- Air II Canopy: Features upgraded materials, strategic reinforcements and a redesigned curve with a 15° to 45° adjustable camera angle.
-
-- Air75 II Frame: Its optimized ducts, connecting braces, and PP blend ensure stable, reliable flights.
-
-- Lightweight & Flight Time: An ultra-lightweight design achieves up to 7:30 flight time with the LAVA II 1S 480mAh battery.
-
-### Specifications
-
-### Three Propulsion Systems
-
-The Air75 II expands its lineup with three distinct performance profiles: Champion, Racing, and Freestyle. Each version is powered by new 0802 brushless motors, featuring an industry-first 0.1mm stator core, specific magnetic and winding designs for superior efficiency and power. Combined with the new GF 1614 3-blade props and driven by the high-output Matrix 1S 5IN1 II Flight Controller—with a 12A continuous (18A peak) ESC—this system is built to reliably meet extreme current demands.
-
-The Champion is equipped with dual‑ball bearing Champion 0802 Motors (28000KV) for maximum power, achieving an exceptional 7.1:1 thrust‑to‑weight ratio for explosive acceleration and track dominance. The Racing features Racing 0802 Motors (25000KV) tuned for razor‑sharp throttle response and agility on technical courses. The Freestyle utilizes Freestyle 0802 Motors (22000KV) optimized for smooth control, superior low‑end torque, and efficient, fluid flying.
-
-### Durability
-
-### Flight Controller
-
-The Matrix 1S 5IN1 II FC employs a 3-point mounting system that creates cushioning space during impacts, reducing stress on core components and lowering the damage rate by up to 80%. Its 1.0mm thickened PCB and optimized layout further enhance crash resilience.
-
-### New Canopy & Frame
-
-Every version is built on the same foundation: the Air II Canopy and the Air75 II Frame, featuring strategic reinforcements and upgraded materials. This combination ensures consistent durability and reliable performance in every flight.
-
-### Community Feedback
-
-In direct response to valuable discussions within the FPV community regarding the durability of Air 5IN1 FC, we conducted a poll across the Tiny Whoop and BETAFPV Facebook groups. The results were clear: over 50% of pilots prioritized improved crash resilience in the Air Series. This feedback became our central design goal for the Air75 II.
-
-Learn more about the poll: https://www.facebook.com/groups/tinywhoop/posts/4292951027592546/
-
-To develop an effective solution, our R&D team evaluated multiple design approaches. Tests indicated that removing a rubber grommet could significantly improve impact protection. To validate this finding, we executed a systematic crash test protocol, comparing the new configuration directly against previous designs.
-
-- Method:
-
-Each unit was accelerated 5 meters in a straight line at level flight throttle and crashed horizontally into a wall. Image transmission, OSD, and receiver signals were monitored after each impact. The test concluded after 20 crashes or upon observed failure.
-
-- Test Results:
-
-- The Engineering Solution:
-
-The data was conclusive: removing the front rubber grommet dramatically reduced stress transfer to the flight controller, lowering the risk of crash-related FC damage by approximately 80%, with negligible impact on flight performance. We took this further in the Air75 II by fully integrating a 3-point mounting system. When combined with the new Matrix 1S 5IN1 II’s 1.0mm thickened PCB and internal reinforcements, the result is a significantly more resilient whoop.
-
-### Precision-Tuned Flying Experience
-
-Every component, from the motor and propeller combination to the flight controller parameters, is meticulously calibrated for each version. This results in three distinct flying characters: the smooth, efficient Freestyle, the razor-sharp Racing, and the max-power Champion—ensuring an optimized experience for every pilot and environment.
-
-### Recommended Parts
-
-- Radio Transmitter: LiteRadio 3, LiteRadio 2 SE
-
-- FC: Matrix 1S 5IN1 II Brushless FC
-
-- Battery: LAVA II 1S 480mAh/580mAh Battery, LAVA 1S 450mAh 75C Battery
-
-- Props: GF 1614 3-B Props
-
-- Motor: 0802 Brushless Motors (2026)
-
-- Frame: Air75 II Frame
-
-- Canopy: Air II Canopy
-
-- Screws: Drone Screw Pack, Meteor Series Motor Fixing Screws Pack (40PCS)
-
-- Sticker: BETAFPV Waterslide Decals
-
-### File
-
-- Download the CLI and Firmware for the Air75 II Champion
-
-### Package
-
-- 1 * Air75 II Brushless Whoop Quadcopter Champion
-
-- 4 * GF 1614 3-B Props
-
-- 4 * M1.4*3 Screws
-
-- 1 * Air II Canopy
-
-- 2 * M1.4*5 Self-tapping Screws
-
-- 4 * M1.4*4 Self-tapping Screws
-
-- 2 * H0.8 Shock-absorbing Balls
-
-- 1 * Type-C to SH1.0 Adapter Board
-
-- 1 * SH1.0-4Pin Adapter Cable
+Air75 II Champion 是一款轴距 75 mm 的 1S 无刷竞速四轴飞行器。Champion 0802 28000KV 双滚珠轴承电机搭配 GF 1614 三叶桨，官方标称推重比为 7.1∶1。裸机重 20.2 g。使用单块 LAVA II 1S 480mAh 电池时，官方参考飞行时间为 6 分 50 秒，实际续航随飞行方式和电池状态而变化。
 
 ## 技术参数
 
-| Champion | Racing | Freestyle |  |
-|---|---|---|---|
-| Weight | 20.2g | 20.9g | 21.3g |
-| Antenna | Whip | Copper pipe |  |
-| Frame | Air75 II |  |  |
-| Wheelbase | 75mm |  |  |
-| Canopy | Air II Canopy |  |  |
-| FC | Matrix 1S 5IN1 II |  |  |
-| ESC | 1S 12A |  |  |
-| VTX | Onboard 5.8G 25mw~400mw |  |  |
-| RX | Onboard Serial ELRS 2.4G |  |  |
-| Camera | C03 |  |  |
-| Props | GF 1614 3-B |  |  |
-| Motors | Champion 0802 (28000KV) - dual-ball bearings | Racing 0802 (25000KV) - brass bushings | Freestyle 0802 (22000KV) - brass bushings |
-| Motor Connection | Soldering | JST1.25 3Pin connector | JST1.25 3Pin connector |
-| Flight Time (with LAVA II 1S 480mAh Batt) | 6:50 | 7:00 | 7:30 |
-| Battery Connector | BT2.0 U Cable Pigtail |  |  |
-| Recommended Battery | LAVA II 1S 480mAh/580mAh |  |  |
+| 项目 | Air75 II Champion |
+|---|---|
+| 裸机重量（不含电池） | 20.2 g |
+| 机架与轴距 | Air75 II，75 mm |
+| 保护罩与摄像头 | Air II Canopy，C03，角度可调 15°–45° |
+| 飞控 | Matrix 1S 5IN1 II，三点固定，PCB 厚 1.0 mm |
+| 电调 | 1S，持续 12 A，峰值 18 A |
+| 图传 | 板载 5.8 GHz，25–400 mW |
+| 接收机 | 板载串口 ELRS 2.4 GHz |
+| 天线 | 鞭状天线（Whip） |
+| 螺旋桨 | GF 1614 3-B，三叶 |
+| 电机 | Champion 0802（2026），28000KV，双滚珠轴承 |
+| 电机连接 | 焊接 |
+| 电池接口 | BT2.0 U Cable Pigtail |
+| 推荐电池 | LAVA II 1S 480mAh 或 580mAh |
+| 单块 480mAh 电池参考续航 | 6 分 50 秒 |
+
+## 套餐清单
+
+### 原厂标配（Air75 II Champion）
+
+- 1 × Air75 II Brushless Whoop Quadcopter Champion
+- 4 × GF 1614 3-B Props
+- 4 × M1.4×3 Screws
+- 1 × Air II Canopy
+- 2 × M1.4×5 Self-tapping Screws
+- 4 × M1.4×4 Self-tapping Screws
+- 2 × H0.8 Shock-absorbing Balls
+- 1 × Type-C to SH1.0 Adapter Board
+- 1 × SH1.0-4Pin Adapter Cable
+
+### 店铺加配（RC1-13）
+
+| 产品 | 数量 | 规格 |
+|---|---|---|
+| BETAFPV HexaCharger 1S | 1 台 | 标准版，6 通道，最大总功率 24 W，支持 BT2.0 和 PH2.0 |
+| BETAFPV LAVA II 1S 480mAh | 4 块 | 每块 480mAh，95C，LiHV，BT2.0 |
+
+## 整套发货包装
+
+- 包装尺寸（长 × 宽 × 高）：200 × 130 × 70 mm（20 × 13 × 7 cm）
+- 整套毛重：450 g
+- 以上尺寸及毛重适用于含原厂标配、店铺加配和外包装的整套 RC1-13。加配内容与包装数据由店铺于 2026-12-21 确认。
+
+## 兼容性与固件
+
+- 厂家推荐遥控器包括 LiteRadio 3 和 LiteRadio 2 SE，需选用匹配 ELRS 2.4 GHz 的版本。
+- 官网另列 LAVA 1S 450mAh 75C 为兼容电池。推荐配件与实际随附品分开记录，发货内容以套餐清单为准。
+- 可选备件包括 Air75 II 机架、Air II 保护罩、GF 1614 三叶桨、Champion 0802 28000KV 焊接版电机、机身螺丝包和 Meteor 系列电机固定螺丝包。外观配件包括 BETAFPV 水贴。
+- 不同批次飞控的 IMU 可能不同。升级前须核对实际 IMU 和 Champion 版本，使用 BETAFPV 提供的匹配固件及 CLI 配置。厂家提示，部分 IMU 尚不受通用 Betaflight 固件支持。
 
 ## 官方资料
 
-https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
+- [Air75 II Champion 单机规格与原厂清单](https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter?variant=43035827011718)
+- [Air75 II 固件与 CLI 配置](https://support.betafpv.com/hc/en-us/articles/54653618858521-CLI-and-Firmware-for-Air75-II)
+- [HexaCharger 1S 标准版规格](https://betafpv.com/products/hexacharger-1s-charger)
+- [LAVA II 1S 480mAh 电池规格](https://betafpv.com/products/lava-ii-1s-battery)
