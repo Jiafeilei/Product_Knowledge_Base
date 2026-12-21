@@ -12,9 +12,10 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
-  Manufacturer SKU: '01010054_1'
-  Official Variant ID: '44333605945478'
-  Official Variant Weight: 200g
+  Length: 135mm 
+  Width: 135mm
+  Height: 70mm
+  Shipping Package Weight: 250g
   Weight: 27.98g
   Wheelbase: 80mm
   Frame: Meteor75 Pro II Frame
@@ -36,11 +37,6 @@ specifications:
   Thrust-to-Weight Ratio: '6.33:1 (LAVA II 1S 580mAh)'
   Included Battery: false
   Included Charger: false
-skus:
-- sku_code: RC1-125
-  attributes:
-    Version: Quadcopter
-    Manufacturer SKU: '01010054_1'
 sources:
 - type: official
   url: https://betafpv.com/products/meteor75-pro-ii-brushless-whoop-quadcopter?variant=44333605945478
