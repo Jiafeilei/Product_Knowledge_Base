@@ -1,5 +1,7 @@
 ---
 product_id: "fvJnomY2r69OzgPZoW"
+sku: RC1-105
+sku_code: RC1-105
 brand: BETAFPV
 model: "P1 HD VRX (Nano)"
 variant: SKYZONE
@@ -10,6 +12,11 @@ status: unverified
 category: Digital Video Receiver
 collected_by: Codex
 specifications:
+  Length: 100mm
+  Width: 50mm
+  Height: 50mm
+  Shipping Package Dimensions: "100 × 50 × 50 mm"
+  Shipping Package Weight: 100g
   Manufacturer SKU: "01160003_3"
   Official Variant ID: "44080746692742"
   Protocol: ArtLynk
@@ -29,6 +36,7 @@ specifications:
 skus:
   - sku_code: "fvJnomY2r69OzgPZoW-01"
     attributes:
+      Store SKU: RC1-105
       Compatible Goggles: SKYZONE
       Manufacturer SKU: "01160003_3"
       Official Variant ID: "44080746692742"
@@ -57,6 +65,7 @@ The SKYZONE edition of the P1 HD VRX (Nano) receives digital video from compatib
 |---|---|
 | Product type | Digital video receiver for goggles |
 | Compatible Goggles option | SKYZONE |
+| Store SKU | `RC1-105` |
 | BETAFPV SKU | `01160003_3` |
 | BETAFPV variant ID | `44080746692742` |
 
@@ -77,7 +86,12 @@ The SKYZONE edition of the P1 HD VRX (Nano) receives digital video from compatib
 | Antenna connector | RP-SMA female, external thread with an inner hole |
 | Maximum microSD capacity | 1 TB |
 
-The manufacturer specifies the receiver size and weight without antennas. The product page does not specify the shipping carton dimensions or gross package weight.
+## 发货包装
+
+| 店铺确认项目 | RC1-105 |
+|---|---|
+| 包装尺寸（长 × 宽 × 高） | 100 × 50 × 50 mm |
+| 发货毛重（含包装） | 100 g |
 
 ## 兼容性
 
