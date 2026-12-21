@@ -1,5 +1,6 @@
 ---
 product_id: KUUDW2cY3i8skyKlFQ
+sku_code: RC1-125
 brand: BETAFPV
 model: Meteor75 Pro II Brushless Whoop Quadcopter
 variant: Quadcopter
@@ -26,13 +27,6 @@ specifications:
   Flight Time (4.35V-3.3V): 10:30 (LAVA II 1S 580mAh) / 11:30 (LAVA II 1S 680mAh)
   Thrust-to-Weight Ratio: 6.33:1 (LAVA II 1S 580mAh)
   Weight: 27.98g
-skus:
-- sku_code: KUUDW2cY3i8skyKlFQ-01
-  attributes:
-    Version: Quadcopter
-- sku_code: KUUDW2cY3i8skyKlFQ-02
-  attributes:
-    Version: Developer Kit
 sources:
 - type: official
   url: https://betafpv.com/products/meteor75-pro-ii-brushless-whoop-quadcopter
