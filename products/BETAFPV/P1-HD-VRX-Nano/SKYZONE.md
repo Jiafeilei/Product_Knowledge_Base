@@ -1,6 +1,5 @@
 ---
 product_id: "fvJnomY2r69OzgPZoW"
-sku: RC1-105
 sku_code: RC1-105
 brand: BETAFPV
 model: "P1 HD VRX (Nano)"
@@ -15,10 +14,7 @@ specifications:
   Length: 100mm
   Width: 50mm
   Height: 50mm
-  Shipping Package Dimensions: "100 × 50 × 50 mm"
   Shipping Package Weight: 100g
-  Manufacturer SKU: "01160003_3"
-  Official Variant ID: "44080746692742"
   Protocol: ArtLynk
   Dimensions (antenna excluded): "32 × 64 × 36 mm"
   Weight (antenna excluded): "33 g"
@@ -33,13 +29,6 @@ specifications:
   Antenna connector: "RP-SMA female (external thread, inner hole)"
   Maximum microSD capacity: "1 TB"
   Compatible goggles: "SKY04L, SKY04X, SKY04O, SKY04X PRO, SKY04O PRO"
-skus:
-  - sku_code: "fvJnomY2r69OzgPZoW-01"
-    attributes:
-      Store SKU: RC1-105
-      Compatible Goggles: SKYZONE
-      Manufacturer SKU: "01160003_3"
-      Official Variant ID: "44080746692742"
 sources:
   - type: official
     url: "https://betafpv.com/products/p1-hd-vrx-nano?variant=44080746692742"
