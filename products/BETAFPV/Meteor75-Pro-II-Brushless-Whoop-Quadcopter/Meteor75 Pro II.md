@@ -37,6 +37,8 @@ specifications:
   Thrust-to-Weight Ratio: '6.33:1 (LAVA II 1S 580mAh)'
   Included Battery: false
   Included Charger: false
+  Included Screws: M1.4 × 6 mm flat head
+  Screw Quantity: 4
 sources:
 - type: official
   url: https://betafpv.com/products/meteor75-pro-ii-brushless-whoop-quadcopter?variant=44333605945478
@@ -101,21 +103,23 @@ Meteor75 Pro II 是一款轴距 80 mm 的 1S 无刷四轴飞行器。机架采�
 | 580 mAh | 10 分 30 秒 | 6.33:1 |
 | 680 mAh | 11 分 30 秒 | 官网未列出 |
 
-## 原厂装箱清单
+## 单机版装箱清单（RC1-125）
+
+装箱内容、配件规格和数量以店铺确认的 Meteor75 Pro II ELRS 2.4G 单机版清单图片为准。
 
 | 物品 | 数量 |
 |---|---|
 | Meteor75 Pro II 已组装整机 | 1 台 |
-| Gemfan 1811 三叶备用桨 | 4 片 |
-| M1.4 × 3 mm 螺丝 | 4 颗 |
-| USB-C 转接板 | 1 个 |
+| Gemfan GF 1811-3B 三叶备用桨 | 4 片 |
+| M1.4 × 6 mm 平头螺丝 | 4 颗 |
+| USB Type-C 转接板 | 1 个 |
 | 4Pin 转接线 | 1 条 |
-| 保护罩配件 | 3 件 |
+| 顶盖装饰件 | 3 件 |
 | 摄像头支架 | 2 个 |
-| 十字螺丝刀 | 1 把 |
-| 用户手册 | 1 份 |
+| 螺丝刀 | 1 把 |
+| 产品说明书 | 1 份 |
 
-原厂整机标配不含电池、充电器、遥控器和视频眼镜。选配遥控器时需匹配 ELRS 2.4 GHz，视频接收设备需支持 5.8 GHz 模拟图传，建议使用支持 16:9 的显示设备。
+本店单机版不含电池、充电器、遥控器和视频眼镜。选配遥控器时需匹配 ELRS 2.4 GHz，视频接收设备需支持 5.8 GHz 模拟图传，建议使用支持 16:9 的显示设备。
 
 ## 包装与重量
 
@@ -123,7 +127,7 @@ Meteor75 Pro II 是一款轴距 80 mm 的 1S 无刷四轴飞行器。机架采�
 
 ## 官方资料
 
-- [Meteor75 Pro II Quadcopter 整机规格、版本信息与装箱清单](https://betafpv.com/products/meteor75-pro-ii-brushless-whoop-quadcopter?variant=44333605945478)
+- [Meteor75 Pro II Quadcopter 整机规格与版本信息](https://betafpv.com/products/meteor75-pro-ii-brushless-whoop-quadcopter?variant=44333605945478)
 - [1102 无刷电机（2026）规格](https://betafpv.com/products/1102-brushless-motors-2026)
 - [Matrix 1S 5IN1 II 飞控规格](https://betafpv.com/products/matrix-1s-5in1-ii-brushless-flight-controller)
 - [Air Camera 规格](https://betafpv.com/products/air-camera)
