@@ -1,6 +1,6 @@
 ---
 product_id: 7HqPCzcNlirH5xFHch
-sku_code: 7HqPCzcNlirH5xFHch-02
+sku_code: RC1-11
 brand: BETAFPV
 model: Air75 II
 variant: Freestyle 1
