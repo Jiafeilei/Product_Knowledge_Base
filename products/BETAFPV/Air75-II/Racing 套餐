@@ -3,8 +3,8 @@ product_id: 7HqPCzcNlirH5xFHch
 sku_code: RC1-12
 brand: BETAFPV
 model: Air75 II
-variant: Racing Plan Versions
-source_url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
+variant: Racing Bundle
+source_url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter?variant=43035827044486
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
@@ -12,19 +12,25 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
-  Weight: 21g
-  Length: 200mm 
+  Weight: 20.9g
+  Dimensions Scope: Shipping package (RC1-12)
+  Length: 200mm
   Width: 130mm
   Height: 70mm
+  Shipping Package Dimensions: 200 × 130 × 70 mm
   Shipping Package Weight: 450g
+  Included Charger: HexaCharger 1S (Standard, 24W)
+  Charger Quantity: 1
+  Included Battery: LAVA II 1S 480mAh 95C LiHV BT2.0
+  Battery Quantity: 4
   Antenna: Copper pipe
   Frame: Air75 II
   Wheelbase: 75mm
   Canopy: Air II Canopy
   FC: Matrix 1S 5IN1 II
-  ESC: 1S 12A
-  VTX: Onboard 5.8G 25mw~400mw
-  RX: Onboard Serial ELRS 2.4G
+  ESC: 1S 12A (18A peak)
+  VTX: Onboard 5.8GHz 25–400mW
+  RX: Onboard Serial ELRS 2.4GHz
   Camera: C03
   Props: GF 1614 3-B
   Motors: Racing 0802 (25000KV) - brass bushings
@@ -32,9 +38,18 @@ specifications:
   Flight Time (with LAVA II 1S 480mAh Batt): '7:00'
   Battery Connector: BT2.0 U Cable Pigtail
   Recommended Battery: LAVA II 1S 480mAh/580mAh
+skus:
+- sku_code: RC1-12
+  attributes:
+    Propulsion System: Racing
+    Package: Air75 II Racing + HexaCharger 1S (Standard) + 4 × LAVA II 1S 480mAh
 sources:
 - type: official
-  url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
+  url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter?variant=43035827044486
+- type: official
+  url: https://betafpv.com/products/hexacharger-1s-charger
+- type: official
+  url: https://betafpv.com/products/lava-ii-1s-battery
 images: []
 tags:
 - air whoop
@@ -43,11 +58,13 @@ tags:
 - recommendation
 ---
 
-# BETAFPV Air75 II Racing
+# BETAFPV Air75 II Racing 套餐（RC1-12）
 
 ## 产品介绍
 
-The BETAFPV Air75 II Racing is a lightweight 75mm 1S FPV racing whoop designed for sharp throttle response and agile control on technical race courses. It features Racing 0802 25000KV motors with brass bushings and JST1.25 3Pin connectors, GF 1614 3-B props, and the Matrix 1S 5IN1 II flight controller with a 12A ESC. Its 20.9g weight and approximately 7:00 flight time are specified for the Racing configuration.
+本店套餐包含 Air75 II Racing 原厂标配一套、HexaCharger 1S 标准版充电器 1 台和 LAVA II 1S 480mAh 电池 4 块。官网 Racing 单机货号为 `01010050_2`，店铺套餐货号为 `RC1-12`。
+
+The BETAFPV Air75 II Racing is a lightweight 75mm 1S FPV racing whoop designed for sharp throttle response and agile control on technical race courses. It features Racing 0802 25000KV motors with brass bushings and JST1.25 3Pin connectors, GF 1614 3-B props, and the Matrix 1S 5IN1 II flight controller with a 12A ESC. The quadcopter weighs 20.9 g without a battery. BETAFPV lists a flight time of about 7 minutes with one LAVA II 1S 480mAh battery.
 
 **Firmware compatibility note:** Due to IMU component substitutions, BETAFPV provides compatible firmware for ICM42622, BMI270, and LSM6DSK320X where applicable. Do not flash generic Betaflight firmware without checking the board's IMU and BETAFPV's supported firmware.
 
@@ -55,26 +72,26 @@ The BETAFPV Air75 II Racing is a lightweight 75mm 1S FPV racing whoop designed f
 
 | Parameter | Racing |
 |---|---|
-| Net Weight | 20.9g |
-| Packaging Weight (standard allowance) | 100g |
-| Shipping Package Weight (estimated) | 120.9g |
+| Weight (without battery) | 20.9g |
 | Antenna | Copper pipe |
 | Frame | Air75 II |
 | Wheelbase | 75mm |
 | Canopy | Air II Canopy |
 | FC | Matrix 1S 5IN1 II |
 | ESC | 1S 12A (18A peak) |
-| VTX | Onboard 5.8G 25mW–400mW |
-| RX | Onboard Serial ELRS 2.4G |
+| VTX | Onboard 5.8GHz 25–400mW |
+| RX | Onboard Serial ELRS 2.4GHz |
 | Camera | C03 |
 | Props | GF 1614 3-B |
 | Motors | Racing 0802 25000KV, brass bushings |
 | Motor Connection | JST1.25 3Pin connector |
 | Flight Time (LAVA II 1S 480mAh) | 7:00 |
 | Battery Connector | BT2.0 U Cable Pigtail |
-| Recommended Battery | LAVA II 1S 480mAh/580mAh  |
+| Recommended Battery | LAVA II 1S 480mAh/580mAh |
 
-### Recommended Parts
+### Recommended Parts（兼容选配）
+
+以下为推荐搭配，随附物品以套餐清单为准。
 
 - Radio Transmitter: LiteRadio 3, LiteRadio 2 SE
 
@@ -94,31 +111,44 @@ The BETAFPV Air75 II Racing is a lightweight 75mm 1S FPV racing whoop designed f
 
 - Sticker: BETAFPV Waterslide Decals
 
+## 套餐清单
 
-### Package
+### 原厂标配（Air75 II Racing）
 
-- 1 * Air75 II Brushless Whoop Quadcopter Racing
+- 1 × Air75 II Brushless Whoop Quadcopter Racing
 
-- 4 * GF 1614 3-B Props
+- 4 × GF 1614 3-B Props
 
-- 4 * M1.4*3 Screws
+- 4 × M1.4×3 Screws
 
-- 1 * Air II Canopy
+- 1 × Air II Canopy
 
-- 2 * M1.4*5 Self-tapping Screws
+- 2 × M1.4×5 Self-tapping Screws
 
-- 4 * M1.4*4 Self-tapping Screws
+- 4 × M1.4×4 Self-tapping Screws
 
-- 2 * H0.8 Shock-absorbing Balls
+- 2 × H0.8 Shock-absorbing Balls
 
-- 1 * Type-C to SH1.0 Adapter Board
+- 1 × Type-C to SH1.0 Adapter Board
 
-- 1 * SH1.0-4Pin Adapter Cable
+- 1 × SH1.0-4Pin Adapter Cable
 
-- 1 * HexaCharger Charger
+### 店铺加配（RC1-12）
 
-- 4 * LAVA II 1S 480mAh
+| 产品 | 数量 | 规格 |
+|---|---|---|
+| BETAFPV HexaCharger 1S | 1 台 | 标准版，24W，6 通道，支持 BT2.0 |
+| BETAFPV LAVA II 1S 480mAh | 4 块 | 95C，LiHV，BT2.0 |
+
+## 整套发货包装
+
+- 包装尺寸（长 × 宽 × 高）：200 × 130 × 70 mm（20 × 13 × 7 cm）
+- 整套毛重：450 g，含飞机、原厂配件、充电器、电池和包装。
+
+店铺于 2026-12-21 确认 RC1-12 的加配品、数量、包装尺寸及毛重。以下官网页面分别用于核对各产品的规格与兼容性。
 
 ## 官方资料
 
-https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
+- [Air75 II Racing（原厂标配）](https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter?variant=43035827044486)
+- [HexaCharger 1S（标准版）](https://betafpv.com/products/hexacharger-1s-charger)
+- [LAVA II 1S（480mAh，4PCS）](https://betafpv.com/products/lava-ii-1s-battery)
