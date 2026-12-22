@@ -17,6 +17,12 @@ specifications:
   Height: 70mm
   Shipping Package Dimensions: 200 × 130 × 70 mm
   Shipping Package Weight: 450g
+  Included Charger: HexaCharger 1S (Standard, 24W)
+  Charger Quantity: 1
+  Included Battery: LAVA II 1S 320mAh 95C LiHV BT2.0
+  Battery Pack Quantity: 1
+  Batteries Per Pack: 5
+  Battery Quantity: 5
   Frame: Air65 II
   Antenna: Copper pipe
   Wheelbase: 65mm
@@ -38,12 +44,16 @@ skus:
   attributes:
     Propulsion System: Freestyle
     Manufacturer Aircraft SKU: "01010049_3"
-    Package: Air65 II Freestyle Bundle
+    Package: Air65 II Freestyle + HexaCharger 1S (Standard) + 5 × LAVA II 1S 320mAh (1 pack)
 sources:
 - type: official
   url: https://betafpv.com/products/air65-ii-brushless-whoop-quadcopter?variant=43035791261830
 - type: official
   url: https://support.betafpv.com/hc/en-us/articles/54654422544409-CLI-and-Firmware-for-Air65-II
+- type: official
+  url: https://betafpv.com/products/lava-ii-1s-battery
+- type: official
+  url: https://betafpv.com/products/hexacharger-1s-charger
 images: []
 tags:
 - 1S
@@ -57,11 +67,11 @@ tags:
 > 单机图片参考：[RC1-1（Air65 II Freestyle）](../../../oss_images/RC1-1/README.md)。RC1-4 的随附物品以本页套餐清单为准。
 <!-- oss-images-link:end -->
 
-# BETAFPV Air65 II Freestyle 套餐（RC1-4）
+# BETAFPV Air65 II Freestyle 花飞版续航套餐（RC1-4）
 
 ## 产品介绍
 
-本页记录 Air65 II Freestyle 花飞版套餐。原厂标配和店铺加配分开列示。
+本店续航套餐包含 Air65 II Freestyle 原厂标配一套、LAVA II 1S 320mAh 电池 1 组（共 5 块）、HexaCharger 1S 基础款六口充电器 1 台，另附提示卡和服务卡各 1 张。
 
 店铺套餐货号为 `RC1-4`，其中的 Freestyle 单机对应 BETAFPV 原厂货号 `01010049_3`。
 
@@ -91,8 +101,8 @@ Air65 II 花飞版采用 0702 25000KV 无刷电机和 GF 1219S 三叶桨，侧�
 ### 原厂标配（Air65 II Freestyle）
 
 - 1 × Air65 II Freestyle 无刷整机
-- 4 × GF 1219S 三叶备用桨
-- 4 × M1.4×3 螺丝
+- 4 × Gemfan（乾丰）1219S-3B 三叶备用桨
+- 4 × M1.4×3 机制螺丝
 - 1 × Air II 备用保护罩
 - 2 × M1.4×5 自攻螺丝
 - 4 × M1.4×4 自攻螺丝
@@ -102,7 +112,14 @@ Air65 II 花飞版采用 0702 25000KV 无刷电机和 GF 1219S 三叶桨，侧�
 
 ### 店铺加配（RC1-4）
 
-待店铺确认电池型号、数量及充电器版本。官网的单机装箱清单未列出电池或充电器。
+| 产品 | 数量 | 规格 |
+|---|---|---|
+| BETAFPV LAVA II 1S 电池 | 1 组（5 块） | 每块 320mAh，95C，LiHV，BT2.0 |
+| BETAFPV HexaCharger 1S | 1 台 | 基础款（标准版），6 通道，最大总功率 24 W，支持 BT2.0 和 PH2.0 |
+| 提示卡 | 1 张 | 随套餐附送 |
+| 服务卡 | 1 张 | 随套餐附送 |
+
+套餐内容依据店铺提供的《Air65 II 花飞版续航套餐》图片。图中电池按组计数，标注的“×1”对应官网 320mAh 五块装。
 
 ## 整套发货包装
 
@@ -120,3 +137,5 @@ Air65 II 花飞版采用 0702 25000KV 无刷电机和 GF 1219S 三叶桨，侧�
 
 - [Air65 II Freestyle 单机规格及原厂清单](https://betafpv.com/products/air65-ii-brushless-whoop-quadcopter?variant=43035791261830)
 - [Air65 II 固件及 CLI 配置](https://support.betafpv.com/hc/en-us/articles/54654422544409-CLI-and-Firmware-for-Air65-II)
+- [LAVA II 1S 电池（320mAh，5 块装）](https://betafpv.com/products/lava-ii-1s-battery)
+- [HexaCharger 1S 充电器（标准版）](https://betafpv.com/products/hexacharger-1s-charger)
