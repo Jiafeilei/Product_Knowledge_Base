@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OSS 图片下载</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #fff;
+      --text: #1f2329;
+      --muted: #646a73;
+      --line: #e5e6eb;
+      --primary: #1664ff;
+      --primary-hover: #0e4fd0;
+      --shadow: 0 1px 3px rgba(0,0,0,.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      padding: 20px 24px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    .meta { color: var(--muted); margin-bottom: 14px; }
+    .controls { display: flex; gap: 12px; flex-wrap: wrap; }
+    input, select, button, a.btn {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #fff;
+      color: var(--text);
+      padding: 8px 12px;
+      font: inherit;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    input { min-width: 260px; }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    main { display: grid; grid-template-columns: 250px 1fr; gap: 16px; padding: 16px 24px 40px; }
+    aside, section { background: var(--card); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); }
+    aside { padding: 12px; max-height: calc(100vh - 150px); overflow: auto; }
+    aside h2 { font-size: 15px; margin: 0 0 10px; }
+    .sku-list { display: flex; flex-direction: column; gap: 4px; }
+    .sku-item {
+      display: flex; justify-content: space-between; gap: 8px;
+      padding: 7px 9px; border-radius: 6px; cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .sku-item:hover { background: #f2f5fa; }
+    .sku-item.active { background: #eaf1ff; border-color: #b9d0ff; }
+    .sku-item small { color: var(--muted); white-space: nowrap; }
+    section { padding: 16px; min-height: 400px; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .section-head h2 { margin: 0; font-size: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+    .card { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
+    .card img { width: 100%; height: 190px; object-fit: cover; display: block; background: #f2f3f5; }
+    .card-body { padding: 10px; }
+    .name { font-size: 12px; color: var(--muted); word-break: break-all; min-height: 34px; }
+    .actions { display: flex; gap: 8px; margin-top: 10px; }
+    .actions a { flex: 1; text-align: center; padding: 6px 8px; font-size: 13px; }
+    .empty { color: var(--muted); padding: 40px; text-align: center; }
+    @media (max-width: 760px) {
+      main { grid-template-columns: 1fr; padding: 12px; }
+      aside { max-height: 240px; }
+      header { padding: 14px 12px; }
+      input { min-width: 180px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>OSS 图片下载</h1>
+    <div class="meta" id="meta">加载中…</div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="搜索 SKU，例如 RC4-55 / GEMFAN" autocomplete="off">
+      <select id="skuSelect" aria-label="SKU 选择"></select>
+      <a class="btn btn-primary" id="readme" href="./README.md">查看文本索引</a>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <h2>SKU 列表</h2>
+      <div class="sku-list" id="skuList"></div>
+    </aside>
+    <section>
+      <div class="section-head">
+        <h2 id="title">请选择 SKU</h2>
+        <span class="meta" id="count"></span>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+  <script>
+    let DATA = { skus: [] };
+    let current = "";
+
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function init() {
+      const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+      fetch('./data.json', { cache: 'no-store' })
+        .then(r => r.json())
+        .then(d => {
+          DATA = d;
+          document.getElementById('meta').textContent =
+            `共 ${d.total_skus} 个 SKU / ${d.total_images} 张图片。点击「下载原图」直接保存；OSS 已设置 attachment。`;
+          const select = document.getElementById('skuSelect');
+          DATA.skus.forEach(x => {
+            const opt = document.createElement('option');
+            opt.value = x.sku;
+            opt.textContent = `${x.sku} (${x.count})`;
+            select.appendChild(opt);
+          });
+          select.addEventListener('change', e => showSKU(e.target.value));
+          document.getElementById('search').addEventListener('input', renderList);
+          renderList();
+          const initial = DATA.skus.some(x => x.sku === hash) ? hash : (DATA.skus[0]?.sku || "");
+          if (initial) showSKU(initial);
+        })
+        .catch(() => {
+          document.getElementById('meta').textContent = 'data.json 加载失败，请检查 GitHub Pages 是否已启用。';
+        });
+    }
+
+    function renderList() {
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      const box = document.getElementById('skuList');
+      const items = DATA.skus.filter(x => !q || x.sku.toLowerCase().includes(q));
+      box.innerHTML = items.slice(0, 500).map(x =>
+        `<div class="sku-item ${x.sku === current ? 'active' : ''}" data-sku="${esc(x.sku)}">
+           <span>${esc(x.sku)}</span><small>${x.count} 张</small>
+         </div>`).join('') || '<div class="empty">无匹配 SKU</div>';
+      box.querySelectorAll('.sku-item').forEach(el => {
+        el.addEventListener('click', () => showSKU(el.dataset.sku));
+      });
+    }
+
+    function showSKU(sku) {
+      const item = DATA.skus.find(x => x.sku === sku);
+      if (!item) return;
+      current = sku;
+      location.hash = encodeURIComponent(sku);
+      document.getElementById('skuSelect').value = sku;
+      document.getElementById('title').textContent = `${sku} — 图片`;
+      document.getElementById('count').textContent = `${item.count} 张`;
+      document.getElementById('readme').href = item.readme;
+      document.getElementById('grid').innerHTML = item.urls.map((url, i) => {
+        const name = url.split('/').pop();
+        return `<div class="card">
+          <img src="${esc(url)}" alt="${esc(name)}" loading="lazy">
+          <div class="card-body">
+            <div class="name">${i + 1}. ${esc(name)}</div>
+            <div class="actions">
+              <a class="btn btn-primary" href="${esc(url)}" download="${esc(name)}">下载原图</a>
+              <a href="${esc(url)}" target="_blank" rel="noopener">新窗口</a>
+            </div>
+          </div>
+        </div>`;
+      }).join('');
+      renderList();
+    }
+
+    init();
+  </script>
+</body>
+</html>
