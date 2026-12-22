@@ -15,6 +15,7 @@ specifications:
   Length: 200mm
   Width: 130mm
   Height: 70mm
+  Shipping Package Weight: 450g
   Frame: Air65 II
   Antenna: Copper pipe
   Wheelbase: 65 mm
