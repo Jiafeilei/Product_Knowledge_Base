@@ -38,6 +38,19 @@
   "rich_content_enabled": true,
   "country_of_origin": "Китай",
   "model_name_value": "sku",
+  "blocked_complete_categories": [
+    "穿越机",
+    "无人机",
+    "drone",
+    "quadcopter",
+    "whoop",
+    "brushless whoop",
+    "fpv kit",
+    "ready-to-fly",
+    "bind-and-fly",
+    "BNF",
+    "RTF"
+  ],
   "color_map": {
     "зеленый": ["翡翠绿", "绿色", "绿", "green", "зелен"],
     "черный": ["黑色", "黑", "black", "черн"],
