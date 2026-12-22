@@ -71,6 +71,10 @@ tags:
 - meteor whoop
 ---
 
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-127](../../../oss_images/RC1-127/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV Meteor75 Pro II 续航套餐（RC1-127）
 
 ## 商品识别

@@ -57,6 +57,10 @@ tags:
 - recommendation
 ---
 
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-11](../../../oss_images/RC1-11/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV Air75 II Freestyle 套餐（RC1-11）
 
 ## 产品介绍

@@ -44,6 +44,10 @@ tags:
   - mini HDMI
 ---
 
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-105](../../../oss_images/RC1-105/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV P1 HD VRX (Nano) — SKYZONE
 
 ## 产品介绍

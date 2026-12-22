@@ -43,6 +43,11 @@ tags:
 - FPV
 - Racing
 ---
+
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-1](../../../oss_images/RC1-1/README.md) · [RC1-2](../../../oss_images/RC1-2/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV Air65 II Racing
 
 ## 产品介绍

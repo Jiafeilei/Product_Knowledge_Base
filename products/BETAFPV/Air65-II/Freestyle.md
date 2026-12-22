@@ -40,6 +40,11 @@ tags:
 - FPV
 - Freestyle
 ---
+
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-1](../../../oss_images/RC1-1/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV Air65 II Freestyle
 
 ## 产品介绍

@@ -40,6 +40,11 @@ tags:
 - FPV
 - Champion
 ---
+
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-3](../../../oss_images/RC1-3/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV Air65 II Champion
 
 ## 产品介绍

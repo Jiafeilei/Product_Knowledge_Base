@@ -58,6 +58,10 @@ tags:
 - meteor whoop
 ---
 
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-125](../../../oss_images/RC1-125/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV Meteor75 Pro II Brushless Whoop Quadcopter（整机版）
 
 ## 商品识别

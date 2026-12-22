@@ -41,6 +41,10 @@ tags:
 - Champion
 ---
 
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-6](../../../oss_images/RC1-6/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV Air65 II Champion
 
 ## 产品介绍

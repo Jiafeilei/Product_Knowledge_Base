@@ -41,6 +41,10 @@ tags:
 - recommendation
 ---
 
+<!-- oss-images-link:start -->
+> OSS 图片（GitHub）：[RC1-7](../../../oss_images/RC1-7/README.md)
+<!-- oss-images-link:end -->
+
 # BETAFPV Air75 II Racing
 
 ## 产品介绍
