@@ -61,7 +61,7 @@ tags:
 > OSS 图片（GitHub）：[RC1-12](../../../oss_images/RC1-12/README.md)
 <!-- oss-images-link:end -->
 
-# BETAFPV Air75 II Racing 套餐（RC1-12）
+# BETAFPV Air75 II Racing 套餐
 
 ## 产品介绍
 

@@ -67,7 +67,7 @@ tags:
 > 单机图片参考：[RC1-1（Air65 II Freestyle）](../../../oss_images/RC1-1/README.md)。RC1-4 的随附物品以本页套餐清单为准。
 <!-- oss-images-link:end -->
 
-# BETAFPV Air65 II Freestyle 花飞版续航套餐（RC1-4）
+# BETAFPV Air65 II Freestyle 花飞版续航套餐
 
 ## 产品介绍
 
