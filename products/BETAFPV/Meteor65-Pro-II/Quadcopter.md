@@ -12,6 +12,10 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
+  Length: 150mm 
+  Width: 150mm
+  Height: 70mm
+  Shipping Package Weight: 200g
   Wheelbase: 70mm
   Frame: Meteor65 Pro II Frame
   FC: Matrix 1S 5IN1 II (Bluejay 1S 12A)
