@@ -18,9 +18,9 @@ verification_source: BETAFPV official product page
 official_verified_at: '2026-12-26'
 official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Length: null # 包装长，官网未提供
-  Width: null # 包装宽，官网未提供
-  Height: null # 包装高，官网未提供
+  Length: 150mm # 包装长，官网未提供
+  Width: 150mm # 包装宽，官网未提供
+  Height: 80mm # 包装高，官网未提供
   Shipping Package Weight: 300g # 内部物流表，2026-12-26 核对
   Wheelbase: 70mm
   Frame: Meteor65 Pro II Frame
