@@ -1,5 +1,6 @@
 ---
 product_id: wfIApERsmAThqcjR6r
+sku_code: RC1-122
 brand: BETAFPV
 model: Meteor65 Pro II
 variant: Quadcopter
@@ -26,17 +27,6 @@ specifications:
   Flight Time (4.35V-3.3V): 5:50 (LAVA II 1S 480mAh)
   Thrust-to-Weight Ratio: 5.17:1 (LAVA II 1S 480mAh)
   Weight: 22.60g
-skus:
-- sku_code: wfIApERsmAThqcjR6r-01
-  attributes:
-    Version: Quadcopter
-- sku_code: wfIApERsmAThqcjR6r-02
-  attributes:
-    Version: Developer Kit
-sources:
-- type: official
-  url: https://betafpv.com/products/meteor65-pro-ii-brushless-whoop-quadcopter
-images: []
 tags:
 - brushless whoop drone
 - meteor whoop
