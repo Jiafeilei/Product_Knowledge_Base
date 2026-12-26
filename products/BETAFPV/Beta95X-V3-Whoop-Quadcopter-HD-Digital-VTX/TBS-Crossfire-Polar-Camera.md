@@ -3,14 +3,36 @@ product_id: P79Jt5wkDxhhXpH91a
 brand: BETAFPV
 model: Beta95X V3 Whoop Quadcopter (HD Digital VTX)
 variant: TBS Crossfire (Polar Camera)
-source_url: https://betafpv.com/products/beta95x-v3-whoop-quadcopter-hd-digital-vtx
+source_url: https://betafpv.com/products/beta95x-v3-whoop-quadcopter-hd-digital-vtx?variant=40039022723206
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
-specifications: {}
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '40039022723206'
+manufacturer_sku: '01010007_3'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
+specifications:
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "95mm"
+  Weight: null
+  FC: "Toothpick F405 AIO 20A V4"
+  Frame: "Beta95X V3 Frame Kit"
+  Motors: "1404 4500KV"
+  Props: "Gemfan D63 3-blade"
+  Receiver: "TBS Crossfire"
+  Camera: "Caddx Polar Camera"
+  VTX: "Caddx Polar Vista system"
+  Recommended Battery: "4S 450mAh (not included)"
+  Battery Connector: "XT30"
+  Flight Time: "about 3.5 min (4S 450mAh, standard HD)"
+  Maximum Takeoff Weight: "173g (official reference)"
 skus:
 - sku_code: P79Jt5wkDxhhXpH91a-01
   attributes:
@@ -41,6 +63,14 @@ tags:
 ---
 
 # BETAFPV Beta95X V3 Whoop Quadcopter (HD Digital VTX) TBS Crossfire (Polar Camera)
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `40039022723206`、厂家 SKU `01010007_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- Polar Camera 版本单独净重未列，不套用标准版净重。
+
+
 
 ## 产品介绍
 

@@ -3,20 +3,36 @@ product_id: eTTqLk9sTzVHnpG8XD
 brand: BETAFPV
 model: Cetus X
 variant: Betaflight (Frsky D8)
-source_url: https://betafpv.com/products/cetus-x-brushless-quadcopter
+source_url: https://betafpv.com/products/cetus-x-brushless-quadcopter?variant=50511430221958
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '50511430221958'
+manufacturer_sku: '01010016_3'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Flight Controller: Cetus BL V3 FC
-  Receiver Protocol: Frsky D8
-  Flight Mode: N/S/M/Turtle Mode
-  VTX: 25-350mW
-  Position Hold: Support
-  Configuration Software: BETAFPV Configurator
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "95mm"
+  Weight: "55g"
+  Frame: "Cetus X Brushless Whoop Frame"
+  FC: "F4 2S 15A V1.0"
+  Motors: "1103 11000KV"
+  Props: "Gemfan 2020 4-blade"
+  Camera: "C04 (Caddx Nano Ant / RunCam Nano 4)"
+  Receiver: "Frsky D8"
+  VTX: "M04 25–400mW"
+  Recommended Battery: "BT2.0 1S 450mAh 75C"
+  Flight Time: "5 min"
+  Camera Tilt: "0–40°"
+  Position Hold: "Not supported"
 skus:
 - sku_code: eTTqLk9sTzVHnpG8XD-01
   attributes:
@@ -38,6 +54,13 @@ tags:
 ---
 
 # BETAFPV Cetus X Betaflight (Frsky D8)
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `50511430221958`、厂家 SKU `01010016_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+
+
 
 ## 产品介绍
 

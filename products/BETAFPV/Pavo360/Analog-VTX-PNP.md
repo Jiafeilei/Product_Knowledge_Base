@@ -3,14 +3,36 @@ product_id: wy6OV6aNNs1t9qdsKV
 brand: BETAFPV
 model: Pavo360
 variant: Analog VTX / PNP
-source_url: https://betafpv.com/products/pavo360-fpv-quadcopter
+source_url: https://betafpv.com/products/pavo360-fpv-quadcopter?variant=40039151665286
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
-specifications: {}
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '40039151665286'
+manufacturer_sku: '01010005_1'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
+specifications:
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "168mm"
+  FC: "F7 6S AIO 35A Toothpick FC"
+  Frame: "Pavo360 Frame"
+  Motors: "2204 2400KV (6S)"
+  Propellers: "Gemfan D76 5-blade"
+  VTX: "A02 800mW"
+  Camera: "Caddx Ratel"
+  Recommended Battery: "3S 850mAh 75C (official package; two batteries)"
+  Flight Time: "about 5 min"
+  Weight: "326g (official reference)"
+  Receiver: "PNP"
+  Battery Connector: "XT30 double-end"
+  Camera Tilt: "0–60°"
 skus:
 - sku_code: wy6OV6aNNs1t9qdsKV-01
   attributes:
@@ -40,6 +62,14 @@ tags:
 ---
 
 # BETAFPV Pavo360 Analog VTX / PNP
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `40039151665286`、厂家 SKU `01010005_1`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 官网包装列 2 块 3S 850mAh 电池；机型电机/FC 为 6S，保持厂家原文两项独立记录。
+
+
 
 ## 产品介绍
 

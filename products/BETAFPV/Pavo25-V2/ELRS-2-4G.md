@@ -3,14 +3,37 @@ product_id: fUEEnwrHWnC57pmmi5
 brand: BETAFPV
 model: Pavo25 V2
 variant: ELRS 2.4G
-source_url: https://betafpv.com/products/pavo25-v2-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/pavo25-v2-brushless-whoop-quadcopter?variant=40340088651910
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
-specifications: {}
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '40340088651910'
+manufacturer_sku: '01010036_1'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
+specifications:
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "112mm"
+  FC: "F722 35A AIO V2"
+  Frame: "Pavo25 V2 Frame"
+  Motors: "1506 4200KV (current specification)"
+  Propellers: "GF D63 3-blade"
+  VTX: "Not included"
+  Camera: "Not included"
+  Recommended Battery: "4S 650–850mAh"
+  Flight Time: "6–8 min"
+  Weight: "153g (excluding O3 and battery; official Pavo35 comparison)"
+  RX Version: "ELRS 2.4G"
+  Battery Connector: "Fixed XT30"
+  Supported VTX: "DJI O3 / Walksnail Avatar HD Pro / Caddx Vista / RunCam Link / analog"
+  VTX Included: false
 skus:
 - sku_code: fUEEnwrHWnC57pmmi5-01
   attributes:
@@ -36,6 +59,14 @@ tags:
 ---
 
 # BETAFPV Pavo25 V2 ELRS 2.4G
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `40340088651910`、厂家 SKU `01010036_1`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 官网同页 Recommended Parts 与 Pavo35 对比表仍出现 1505 4600KV；按当前主规格 1506 4200KV 录入，批次存在差异时请按实物确认。
+
+
 
 ## 产品介绍
 

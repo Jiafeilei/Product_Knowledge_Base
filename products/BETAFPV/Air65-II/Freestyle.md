@@ -5,32 +5,36 @@ brand: BETAFPV
 model: Air65 II
 variant: Freestyle
 category: Brushless Whoop Quadcopter
-source_url: https://betafpv.com/products/air65-ii-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/air65-ii-brushless-whoop-quadcopter?variant=43035791261830
 source_platform: brand
 collected_at: '2026-11-07T03:17:31+08:00'
 status: unverified
 confidence: 0.95
+manufacturer_variant_id: '43035791261830'
+manufacturer_sku: '01010049_3'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Shipping Package Weight: null # 物流包裹字段待测量或飞书校准，不得以机身尺寸/净重代替
   Length: 90 mm
   Width: 90 mm
   Height: 40 mm
-  Weight: 200g
-  Frame: Air65 II
-  Antenna: Copper pipe
-  Wheelbase: 65 mm
-  Canopy: Air II Canopy
-  FC: Matrix 1S 5IN1 II
-  ESC: 1S 12A
-  VTX: Onboard 5.8G 25mw~400mw
-  RX: Onboard Serial ELRS 2.4G
-  Camera: C03
-  Motors: Freestyle 0702 (25000KV) - brass bushings
-  Motor Connection: JST1.25 3Pin connector
-  Props: GF 1219S 3-B
-  Flight Time (with LAVA II 1S 320mAh Batt): '5:00'
-  Battery Connector: BT2.0 U Cable Pigtail
-  Recommended Battery: LAVA II 1S 280mAh/320mAh
+  Shipping Package Weight: null # 物流包裹字段待测量或飞书校准，不得以机身尺寸/净重代替
+  Weight: "17.8g"
+  Frame: "Air65 II"
+  Antenna: "Copper pipe"
+  Wheelbase: "65mm"
+  Canopy: "Air II Canopy"
+  FC: "Matrix 1S 5IN1 II"
+  ESC: "1S 12A (18A peak)"
+  VTX: "Onboard 5.8GHz 25–400mW"
+  RX: "Onboard Serial ELRS 2.4G"
+  Camera: "C03"
+  Motors: "Freestyle 0702 (25000KV) - brass bushings"
+  Motor Connection: "JST1.25 3Pin connector"
+  Props: "GF 1219S 3-B"
+  Flight Time (with LAVA II 1S 320mAh Batt): "5:00"
+  Battery Connector: "BT2.0 U Cable Pigtail"
+  Recommended Battery: "LAVA II 1S 280mAh/320mAh"
 sources:
 - type: official
   url: https://betafpv.com/products/air65-ii-brushless-whoop-quadcopter
@@ -47,6 +51,14 @@ tags:
 <!-- oss-images-link:end -->
 
 # BETAFPV Air65 II Freestyle
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `43035791261830`、厂家 SKU `01010049_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 SKU 保留 `RC1-1`。
+- 原 Weight 字段 200g/450g 与官网飞机净重不符；原数字未证实为实际发货毛重，保留历史记录，不写入物流重量。
+
+
 
 ## 产品介绍
 

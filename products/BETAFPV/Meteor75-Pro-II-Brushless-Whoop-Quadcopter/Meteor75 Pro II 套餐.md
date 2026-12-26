@@ -11,30 +11,35 @@ status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+base_manufacturer_variant_id: '44333605945478'
+base_manufacturer_sku: '01010054_1'
+is_internal_bundle: true
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
   Length: 200mm
   Width: 140mm
   Height: 70mm
-  Shipping Package Dimensions: 200 × 140 × 70 mm
   Shipping Package Weight: 520g
-  Weight: 27.98g
-  Wheelbase: 80mm
-  Frame: Meteor75 Pro II Frame
-  FC: Matrix 1S 5IN1 II (Bluejay 1S 12A)
+  Shipping Package Dimensions: 200 × 140 × 70 mm
+  Weight: "27.98g"
+  Wheelbase: "80mm"
+  Frame: "Meteor75 Pro II Frame"
+  FC: "Matrix 1S 5IN1 II (Bluejay 1S 12A)"
   ESC: 1S 12A continuous, 18A peak
-  Camera: Air Camera (16:9)
+  Camera: "Air Camera (16:9)"
   Camera FOV: 173°
-  Motors: Freestyle 1102 Motors (2026)
+  Motors: "Freestyle 1102 Motors (2026)"
   Motor KV: 21000KV
   Motor Connector: JST1.25-3Pin
-  Propellers: GF 1811 3-Blade Props
+  Propellers: "GF 1811 3-blade"
   Canopy: Canopy for Micro Camera 2022
-  VTX: Onboard analog 5.8GHz 25–400mW
-  Receiver: Onboard Serial ELRS 2.4GHz
+  VTX: "Onboard analog 25–400mW"
+  Receiver: "Onboard Serial ELRS 2.4G"
   Battery Connector: BT2.0
   Battery Slot Size: 16.1 × 6.3 mm
   Recommended Battery: LAVA II 1S 480mAh/580mAh/680mAh
-  Flight Time (4.35V-3.3V): '10:30 (LAVA II 1S 580mAh) / 11:30 (LAVA II 1S 680mAh)'
+  Flight Time (4.35V-3.3V): "10:30 (LAVA II 1S 580mAh) / 11:30 (LAVA II 1S 680mAh)"
   Thrust-to-Weight Ratio: '6.33:1 (LAVA II 1S 580mAh)'
   Included Battery: LAVA II 1S 680mAh 95C LiHV BT2.0
   Battery Quantity: 4
@@ -76,6 +81,14 @@ tags:
 <!-- oss-images-link:end -->
 
 # BETAFPV Meteor75 Pro II 续航套餐
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `44333605945478`、厂家 SKU `01010054_1`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 SKU 保留 `RC1-127`。
+- 本文件为内部自配套餐，厂家变体 ID 和 SKU 对应基础整机，并非整套厂家 SKU；原有配件清单和物流数据保留。
+
+
 
 ## 商品识别
 

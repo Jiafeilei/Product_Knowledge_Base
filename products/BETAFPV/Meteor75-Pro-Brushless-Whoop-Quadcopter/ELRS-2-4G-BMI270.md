@@ -3,33 +3,37 @@ product_id: qfdBAHJgqgXmZmISnT
 brand: BETAFPV
 model: Meteor75 Pro Brushless Whoop Quadcopter
 variant: ELRS 2.4G (BMI270)
-source_url: https://betafpv.com/products/meteor75-pro-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/meteor75-pro-brushless-whoop-quadcopter?variant=42995723337862
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '42995723337862'
+manufacturer_sku: '01010026_5'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Matrix ELRS 2.4G (2024): ELRS 2.4G (2023)
-  Frame: Blue Meteor75 Pro Frame , white Micro canopy
-  Wheelbase: 80.8mm
-  Weight: 30.5g
-  FC: Matrix 1S
-  MCU: STM32G473CEU6
-  OSD: 'BetaFlight OSD: AT7456E'
-  ESC: 1S, 5A
-  MCU Frequency: 168MHz
-  Gyro: ICM42688P
-  Gyro max. sampling rate: 8KHz
-  Blackbox Memory: 16M
-  RX: Onboard Serial ELRS 2.4GHz
-  VTX: Onboard 5.8GHz 48 Channels, 400mW
-  Camera: C03
-  Motor: 1102 21000KV
-  Props: GF 45mm-3B
-  Recommeded battery: LAVA II 1S 580mAh Battery
-  Flight time: '6:30'
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "80.8mm"
+  FC: "Matrix 1S Brushless FC"
+  Frame: "Meteor75 Pro Frame"
+  Motors: "1102 21000KV"
+  Propellers: "Gemfan 45mm 3-blade"
+  VTX: "Onboard 5.8GHz 400mW"
+  Camera: "C03"
+  Recommended Battery: "LAVA II 1S 580mAh"
+  Flight Time: "6:30"
+  Weight: "30.5g (aircraft reference)"
+  Receiver: "Serial ELRS 2.4G"
+  Canopy: "Micro Camera 2022"
+  Tilt: "20° / 30°"
+  Gyro: "BMI270"
 skus:
 - sku_code: qfdBAHJgqgXmZmISnT-01
   attributes:
@@ -51,6 +55,14 @@ tags:
 ---
 
 # BETAFPV Meteor75 Pro Brushless Whoop Quadcopter ELRS 2.4G (BMI270)
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `42995723337862`、厂家 SKU `01010026_5`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 官网存在不同历史批次 FC/陀螺仪数据；当前主规格是 Matrix 1S，具体批次需按实物确认。
+
+
 
 ## 产品介绍
 

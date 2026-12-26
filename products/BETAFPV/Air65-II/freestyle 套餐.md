@@ -10,35 +10,40 @@ source_platform: brand
 collected_at: '2026-11-07T03:17:31+08:00'
 status: unverified
 confidence: 0.95
+base_manufacturer_variant_id: '43035791261830'
+base_manufacturer_sku: '01010049_3'
+is_internal_bundle: true
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Weight: 17.8g
   Length: 200mm
   Width: 130mm
   Height: 70mm
-  Shipping Package Dimensions: 200 × 130 × 70 mm
   Shipping Package Weight: 450g
+  Shipping Package Dimensions: 200 × 130 × 70 mm
+  Weight: "17.8g"
   Included Charger: HexaCharger 1S (Standard, 24W)
   Charger Quantity: 1
   Included Battery: LAVA II 1S 320mAh 95C LiHV BT2.0
   Battery Pack Quantity: 1
   Batteries Per Pack: 5
   Battery Quantity: 5
-  Frame: Air65 II
-  Antenna: Copper pipe
-  Wheelbase: 65mm
-  Canopy: Air II Canopy
-  FC: Matrix 1S 5IN1 II
-  ESC: 1S 12A (18A peak)
-  VTX: Onboard 5.8GHz 25–400mW
-  RX: Onboard Serial ELRS 2.4GHz
-  Camera: C03
+  Frame: "Air65 II"
+  Antenna: "Copper pipe"
+  Wheelbase: "65mm"
+  Canopy: "Air II Canopy"
+  FC: "Matrix 1S 5IN1 II"
+  ESC: "1S 12A (18A peak)"
+  VTX: "Onboard 5.8GHz 25–400mW"
+  RX: "Onboard Serial ELRS 2.4G"
+  Camera: "C03"
   Camera Angle: 15°–45°
-  Motors: Freestyle 0702 (25000KV) - brass bushings
-  Motor Connection: JST1.25 3Pin connector
-  Props: GF 1219S 3-B
-  Flight Time (with LAVA II 1S 320mAh Batt): '5:00'
-  Battery Connector: BT2.0 U Cable Pigtail
-  Recommended Battery: LAVA II 1S 280mAh/320mAh
+  Motors: "Freestyle 0702 (25000KV) - brass bushings"
+  Motor Connection: "JST1.25 3Pin connector"
+  Props: "GF 1219S 3-B"
+  Flight Time (with LAVA II 1S 320mAh Batt): "5:00"
+  Battery Connector: "BT2.0 U Cable Pigtail"
+  Recommended Battery: "LAVA II 1S 280mAh/320mAh"
 skus:
 - sku_code: RC1-4
   attributes:
@@ -68,6 +73,14 @@ tags:
 <!-- oss-images-link:end -->
 
 # BETAFPV Air65 II Freestyle 花飞版续航套餐
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `43035791261830`、厂家 SKU `01010049_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 SKU 保留 `RC1-4`。
+- 本文件为内部自配套餐，厂家变体 ID 和 SKU 对应基础整机，并非整套厂家 SKU；原有配件清单和物流数据保留。
+
+
 
 ## 产品介绍
 

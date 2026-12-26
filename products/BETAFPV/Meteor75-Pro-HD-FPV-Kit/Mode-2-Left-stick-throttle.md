@@ -3,31 +3,42 @@ product_id: TvuQkNhjkb3t1sKO7T
 brand: BETAFPV
 model: Meteor75 Pro HD FPV Kit
 variant: Mode 2 (Left stick throttle)
-source_url: https://betafpv.com/products/meteor75-pro-hd-fpv-kit
+source_url: https://betafpv.com/products/meteor75-pro-hd-fpv-kit?variant=43915913363590
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: RTF KIT
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '43915913363590'
+manufacturer_sku: '01020013_3'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Goggles: VR04 HD
-  Radio Transmitter: LiteRadio 4 SE
-  VTX: P1 Air Unit
-  VTX Power & Range: 200mW and 400m
-  Camera: P1 VTX camera
-  Camera Tilt: 10°- 30°
-  FC: Matrix 1S 3IN1
-  Frame: Transparent Gray Meteor75 Pro Frame
-  Wheelbase: 80.8mm
-  Motors: 1102 21000KV /18000KV Motors
-  Props: GF 45mm 3-Blade
-  Battery: LAVA II 1S 580mAh Battery
-  Battery Connector: BT2.0
-  Battery Charger: BT2.0 1S Battery Charger and Voltage Tester
-  RX: Serial ExpressLRS 2.4G 3.0
-  Flight Time: 5.5min
-  Takeoff Weight: 51.5g
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "80.8mm"
+  FC: "Matrix 1S 3IN1 HD"
+  Frame: "Meteor75 Pro Frame"
+  Motors: "1102 21000KV / 18000KV"
+  Propellers: "Gemfan 45mm 3-blade"
+  VTX: "P1 Air Unit"
+  Camera: "P1 VTX camera"
+  Recommended Battery: "LAVA II 1S 580/680mAh"
+  Flight Time: "5:30"
+  Weight: "37.5g (aircraft reference)"
+  Receiver: "Serial ELRS 2.4G"
+  Canopy: "Micro Canopy for HD Camera"
+  Goggles: "VR04 HD"
+  Radio Transmitter: "LiteRadio 4 SE"
+  VTX Power & Range: "200mW; manufacturer reference 400m"
+  Camera Tilt: "10–30°"
+  Battery Connector: "BT2.0"
+  Battery Charger: "BT2.0 1S charger/voltage tester"
+  Takeoff Weight: "51.5g"
 skus:
 - sku_code: TvuQkNhjkb3t1sKO7T-01
   attributes:
@@ -43,6 +54,14 @@ tags:
 ---
 
 # BETAFPV Meteor75 Pro HD FPV Kit Mode 2 (Left stick throttle)
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `43915913363590`、厂家 SKU `01020013_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 官网 2026 年 7 月起电机已更新；具体发货批次按实际产品确认。
+
+
 
 ## 产品介绍
 

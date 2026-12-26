@@ -3,16 +3,35 @@ product_id: ksXuQBiQwALQW8QGSP
 brand: BETAFPV
 model: Meteor75 Pro P1
 variant: P1 VTX
-source_url: https://betafpv.com/products/meteor75-pro-p1-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/meteor75-pro-p1-brushless-whoop-quadcopter?variant=42994707529862
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '42994707529862'
+manufacturer_sku: '01010043_6'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  V1: V2
-  V2: V2
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "80.8mm"
+  FC: "Matrix 1S 3IN1 HD"
+  Frame: "Meteor75 Pro Frame"
+  Motors: "1102 21000KV / 18000KV"
+  Propellers: "Gemfan 45mm 3-blade"
+  VTX: "P1 Air Unit"
+  Camera: "P1 VTX camera"
+  Recommended Battery: "LAVA II 1S 580/680mAh"
+  Flight Time: "5:30"
+  Weight: "37.5g (aircraft reference)"
+  Receiver: "Serial ELRS 2.4G"
+  Canopy: "Micro Canopy for HD Camera"
 skus:
 - sku_code: ksXuQBiQwALQW8QGSP-01
   attributes:
@@ -31,6 +50,14 @@ tags:
 ---
 
 # BETAFPV Meteor75 Pro P1 P1 VTX
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `42994707529862`、厂家 SKU `01010043_6`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 官网 2026 年 7 月起电机已更新；具体发货批次按实际产品确认。
+
+
 
 ## 产品介绍
 

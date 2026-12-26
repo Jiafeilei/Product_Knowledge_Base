@@ -11,7 +11,14 @@ status: verified
 category: USB Simulator Controller
 collected_by: workbuddy
 confidence: 1.0
+sku_code: null # 内部 RC1 SKU 待匹配
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
   mode: Mode 2 (Left stick throttle)
   throttle_stick: Left
   channels: 8
@@ -70,6 +77,14 @@ tags: [literadio, simulator, mode2, usb]
 ---
 
 # BETAFPV LiteRadio 2 SIM Controller — Mode 2 (Left stick throttle)
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号与既有 Mode 2 范围及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 保留既有用户指定兼容版本/Mode 2 范围，不新增未请求的非整机型号。
+
+
 
 ## 产品定位
 

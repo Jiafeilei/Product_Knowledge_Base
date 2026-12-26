@@ -3,20 +3,36 @@ product_id: ycy38lyzY14dPUjFVo
 brand: BETAFPV
 model: Pavo Pico
 variant: Walksnail/Vista PNP / TBS
-source_url: https://betafpv.com/products/pavo-pico-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/pavo-pico-brushless-whoop-quadcopter?variant=40164423729286
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '40164423729286'
+manufacturer_sku: '01010032_3'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Weight: 4.23g
-  BEC: 5V@3A for External RX
-  Connector for DJI O3: Not support
-  ESC Current: 12A
-  ESC Input Voltage: 1-2S
-  Number of Serial Ports: 2*UART, 1*SBUS
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "80.8mm"
+  FC: "F4 2–3S 20A AIO V1"
+  Frame: "Pavo Pico Frame"
+  Motors: "1102 14000KV"
+  Propellers: "GF 45mm 3-blade"
+  VTX: "Not included"
+  Camera: "Not included"
+  Recommended Battery: "LAVA 2S 450mAh 75C"
+  Flight Time: "4 min (reference with HD VTX)"
+  Weight: "34.6g (PNP; official comparison table)"
+  RX Version: "TBS"
+  VTX Included: false
+  Supported VTX: "Walksnail Avatar / Vista"
 skus:
 - sku_code: ycy38lyzY14dPUjFVo-01
   attributes:
@@ -49,6 +65,14 @@ tags:
 ---
 
 # BETAFPV Pavo Pico Walksnail/Vista PNP / TBS
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `40164423729286`、厂家 SKU `01010032_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 原 4.23g 是 FC 板的重量而非整机净重；PNP 34.6g 根据官网 Pavo20/Pavo Pico II 对比表。
+
+
 
 ## 产品介绍
 

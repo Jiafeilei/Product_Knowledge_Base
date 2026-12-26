@@ -3,30 +3,40 @@ product_id: 8H9vbqZfWwnrmkHdgu
 brand: BETAFPV
 model: Pavo20 Pro II
 variant: 3S / PNP / ELRS 2.4G
-source_url: https://betafpv.com/products/pavo20-pro-ii-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/pavo20-pro-ii-brushless-whoop-quadcopter?variant=44203247108230
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '44203247108230'
+manufacturer_sku: '01010048_5'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Wheelbase: 93.9mm
-  Weight (PNP): 72.6g
-  Weight (without battery): 116.2g
-  Frame: Black Pavo20 Pro II Frame
-  Props: GF D2.2 3-Blade
-  HD VTX Bracket: O4 Air Unit Pro Bracket
-  Compatible VTX: DJI O4, O4 Wide, O4 Pro
-  RX: Serial ELRS, DJI SBUS
-  Motor Connector: JST1.25-3Pin
-  Motors: LAVA 1104|5500KV
-  FC: Cube 3IN1 2-4S 30A
-  Thrust-to-Weight Ratio: 5.5:1 (O4 Pro)
-  Recommended Battery: LAVA II 4S 580mAh/680mAh Battery
-  Flight Time: 8:30 (4S 580mAh) / 10:30 (4S 680mAh)
-  Filter Installation: Vertical
-  LED Strip: RGB
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "93.9mm"
+  FC: "F4 2–3S 20A AIO FC"
+  Frame: "Pavo20 Pro II Frame"
+  Motors: "LAVA 1104 7200KV"
+  Propellers: "GF D2.2 3-blade"
+  VTX: "Not included"
+  Camera: "Not included"
+  Recommended Battery: "LAVA II 3S 580/680mAh; LAVA 3S 450/550mAh"
+  Flight Time: "7:30 (3S 580mAh) / 9:00 (3S 680mAh)"
+  Weight: "72.6g (PNP; family reference)"
+  RX: "ELRS 2.4G"
+  Battery Connector: "XT30"
+  Battery Slot: "29mm × unlimited height"
+  HD VTX Bracket: "O4 Air Unit Pro / O4 Air Unit Bracket II"
+  VTX Included: false
+  Supported VTX: "DJI O4 Air Unit Pro / DJI O4 Air Unit"
+  LED Strip: "NightFire RGB"
 skus:
 - sku_code: 8H9vbqZfWwnrmkHdgu-01
   attributes:
@@ -73,6 +83,14 @@ tags:
 ---
 
 # BETAFPV Pavo20 Pro II 3S / PNP / ELRS 2.4G
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `44203247108230`、厂家 SKU `01010048_5`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 官网 3S/4S 配置分开记录；官网重量仅按 PNP/O4 Pro 列出，不保证不同动力版本实测重量一致。
+
+
 
 ## 产品介绍
 

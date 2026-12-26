@@ -3,29 +3,37 @@ product_id: HjFMhWaLTYBo3cMpjR
 brand: BETAFPV
 model: Pavo35
 variant: TBS
-source_url: https://betafpv.com/products/pavo35-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/pavo35-brushless-whoop-quadcopter?variant=40377189662854
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '40377189662854'
+manufacturer_sku: '01010037_2'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Wheelbase: 112mm
-  Motor: 1505 | 4600KV
-  Props: GF D63-3
-  Battery Connector: Fixed XT30
-  Weight(excluding DJI O3 Air Unit, Battery): 153g
-  Weight(including DJI O3 Air Unit): 190g
-  Battery: 4S 650mAh～850mAh
-  Flight Time: 6~8 mins
-  Recommend Camera: Naked GoPro 12、DJI Action 2、Insta Go 3
-  FC: F722 35A AIO V2
-  Support VTX: DJI O3 Air Unit Walksnail Avatar HD Pro Kit Caddx Vista Kit/RUNCAM
-    Link Analog camera
-  Support Camera: DJI O3 Avatar HD Pro Caddx, RUNCAM series 19mm&20mm HD Analog 19mm
-  RX Version: ELRS, TBS
-  Camera Mount: GoPro Mount
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "148mm"
+  FC: "F722 35A AIO V2"
+  Frame: "Pavo35 Frame"
+  Motors: "2006 2400KV"
+  Propellers: "GF D90S 3-blade"
+  VTX: "Not included"
+  Camera: "Not included"
+  Recommended Battery: "6S 1050–1400mAh"
+  Flight Time: "10–12 min"
+  Weight: "238g (excluding DJI O3 and battery)"
+  RX Version: "TBS"
+  Battery Connector: "Fixed XT60"
+  Weight(including DJI O3 Air Unit): "275g (reference)"
+  VTX Included: false
 skus:
 - sku_code: HjFMhWaLTYBo3cMpjR-01
   attributes:
@@ -51,6 +59,13 @@ tags:
 ---
 
 # BETAFPV Pavo35 TBS
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `40377189662854`、厂家 SKU `01010037_2`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+
+
 
 ## 产品介绍
 

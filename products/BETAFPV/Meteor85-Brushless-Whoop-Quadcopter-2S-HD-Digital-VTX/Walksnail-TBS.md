@@ -3,23 +3,35 @@ product_id: 0O9fB9bUarV0Qc4CSX
 brand: BETAFPV
 model: Meteor85 Brushless Whoop Quadcopter (2S HD Digital VTX)
 variant: Walksnail / TBS
-source_url: https://betafpv.com/products/meteor85-brushless-whoop-quadcopter-2s-hd-digital-vtx
+source_url: https://betafpv.com/products/meteor85-brushless-whoop-quadcopter-2s-hd-digital-vtx?variant=40100175708294
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '40100175708294'
+manufacturer_sku: '01010019_3'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Frame: Meteor85 whoop frame
-  Power: 2S
-  Battery: LAVA 2S 450mAh 75C Battery
-  FC: F4 1-2S 12A FC (2022)
-  RX: SPI ELRS 2.4G, SPI Frsky
-  Camera: Walksnail Camera or HDZero Camera
-  VTX: Walksnail Avatar Mini HD VTX or HDZero Whoop Lite Bundle
-  Flight Time: 6 mins (HDZero) or 5 mins (Walksnail)
-  Used For: Acro, dive, power loop freestyle tricks, and outdoor flying
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "85mm"
+  FC: "F4 1–2S 12A FC"
+  Frame: "Meteor85 Frame"
+  Motors: "1103 11000KV"
+  Propellers: "Gemfan 2015 2-blade"
+  VTX: "Walksnail Avatar Mini HD"
+  Camera: "Walksnail Avatar Nano"
+  Recommended Battery: "LAVA 2S 450mAh 75C"
+  Flight Time: "5 min"
+  Weight: "52.57g (without battery)"
+  Receiver: "TBS"
+  Camera Tilt: "0–45°"
 skus:
 - sku_code: 0O9fB9bUarV0Qc4CSX-01
   attributes:
@@ -57,6 +69,13 @@ tags:
 ---
 
 # BETAFPV Meteor85 Brushless Whoop Quadcopter (2S HD Digital VTX) Walksnail / TBS
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `40100175708294`、厂家 SKU `01010019_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+
+
 
 ## 产品介绍
 

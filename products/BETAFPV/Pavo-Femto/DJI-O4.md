@@ -3,31 +3,37 @@ product_id: 2vG7Fmg2Nna8KCnSW9
 brand: BETAFPV
 model: Pavo Femto
 variant: DJI O4
-source_url: https://betafpv.com/products/pavo-femto-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/pavo-femto-brushless-whoop-quadcopter?variant=41505688748166
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '41505688748166'
+manufacturer_sku: '01010042_2'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Frame: Black Pavo Femto Frame
-  HD VTX Bracket: Black O4 Air Unit Bracket II
-  Wheelbase: 75mm
-  Weight: 52.2g (O4 Air Unit included)
-  FC: F4 2-3S 20A AIO FC
-  MCU: STM32F405RGT6
-  Gyro: ICM42688P/ICM42605
-  Blackbox Memory: 16M
-  RX: Onboard Serial ELRS 2.4GHz
-  VTX: DJI O4 Air Unit
-  ESC: Onboard 2-3S 20A BLS ESC*4
-  Motor Connector: JST1.25-3Pin
-  Motor: LAVA 1102|14000KV
-  Prop: GF 40mm 3-B (1611)
-  Thrust-to-Weight Ratio: 6.75:1 (with DJI O4 Air Unit)
-  Recommended Battery: LAVA II 2S 580mAh/680mAH Battery , LAVA 2S 450mAh Battery
-  Flight Time: 5:15 min
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "75mm"
+  FC: "F4 2–3S 20A AIO FC"
+  Frame: "Pavo Femto Frame"
+  Motors: "LAVA 1102 14000KV"
+  Propellers: "Gemfan 1611 40mm 3-blade"
+  VTX: "DJI O4 Air Unit"
+  Camera: "DJI O4 Camera"
+  Recommended Battery: "LAVA II 2S 580/680mAh; LAVA 2S 450mAh"
+  Flight Time: "5:15 (position hold reference)"
+  Weight: "52.2g (O4 included)"
+  RX: "Onboard Serial ELRS 2.4G"
+  HD VTX Bracket: "O4 Air Unit Bracket II"
+  Motor Connector: "JST1.25-3Pin"
+  VTX Included: true
 skus:
 - sku_code: 2vG7Fmg2Nna8KCnSW9-01
   attributes:
@@ -50,6 +56,13 @@ tags:
 ---
 
 # BETAFPV Pavo Femto DJI O4
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `41505688748166`、厂家 SKU `01010042_2`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+
+
 
 ## 产品介绍
 

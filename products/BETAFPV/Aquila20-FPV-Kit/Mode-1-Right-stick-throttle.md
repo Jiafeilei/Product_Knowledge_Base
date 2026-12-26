@@ -3,29 +3,40 @@ product_id: GJf1jFdbnll19glyxT
 brand: BETAFPV
 model: Aquila20 FPV Kit
 variant: Mode 1 (Right stick throttle)
-source_url: https://betafpv.com/products/aquila20-fpv-kit
+source_url: https://betafpv.com/products/aquila20-fpv-kit?variant=42460208857222
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: RTF KIT
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '42460208857222'
+manufacturer_sku: '01020015_2'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Goggles: VR04 FPV Goggles
-  Radio Transmitter: LiteRadio 4 SE Radio Transmitter
-  Flight Controller: Aquila20 V1.0
-  Remote Controller Protocol: ExpressLRS 2.4G V3
-  VTX Power & Range: 350mW and range above 200m
-  Camera: C04 ( 1/3" CMOS )
-  Camera Tilt: 10°-30°
-  Battery: Aquila20 Exclusive Battery 2S HV 1100mAh
-  Charger: 2S HV Battery Charger and Voltage Tester with BT3.0 Connector
-  Props: Gemfan 2218 3-Blade Propellers
-  Motor: 1103|10500KV motors
-  Wheelbase: 100mm
-  Takeoff Weight: 122±1.0g
-  Flight Modes: N/S/M Mode
-  Flight Time: About 10 mins
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "100mm"
+  Flight Controller: "Aquila20 V1.0"
+  Battery: "Aquila20 2S HV 1100mAh"
+  Charger: "2S HV BT3.0 charger/voltage tester"
+  Props: "Gemfan 2218 3-blade"
+  Motor: "1103 10500KV"
+  Remote Controller Protocol: "ExpressLRS 2.4G V3"
+  Camera Tilt: "10–30°"
+  Flight Modes: "N/S/M"
+  Flight Time: "about 10 min"
+  Takeoff Weight: "122±1.0g"
+  VTX: "Aquila20 analog VTX"
+  Camera: "C04 (1/3-inch CMOS)"
+  VTX Power & Range: "350mW; manufacturer reference >200m"
+  Battery Connector: "BT3.0"
+  Goggles: "VR04 FPV"
+  Radio Transmitter: "LiteRadio 4 SE"
 skus:
 - sku_code: GJf1jFdbnll19glyxT-01
   attributes:
@@ -43,6 +54,13 @@ tags:
 ---
 
 # BETAFPV Aquila20 FPV Kit Mode 1 (Right stick throttle)
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `42460208857222`、厂家 SKU `01020015_2`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+
+
 
 ## 产品介绍
 

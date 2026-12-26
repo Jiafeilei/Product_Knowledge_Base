@@ -3,28 +3,38 @@ product_id: KiclRPJm5zSOKaBCjN
 brand: BETAFPV
 model: Meteor75 Pro II O4
 variant: DJI O4 Wide / SBUS
-source_url: https://betafpv.com/products/meteor75-pro-ii-o4-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/meteor75-pro-ii-o4-brushless-whoop-quadcopter?variant=44067834921094
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '44067834921094'
+manufacturer_sku: '01010051_3'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Wheelbase: 80mm
-  Frame: Meteor75 Pro II Frame
-  Canopy: Blue Canopy II for O4 Air Unit
-  VTX: DJI O4 Wide Air Unit
-  Camera: DJI O4 Wide Camera
-  Motors: Freestyle 1102 Motors (2026)
-  Propellers: GF 1811 3-Blade Props
-  FC: Matrix 1S 3IN1 HD FC
-  Receiver: Onboard Serial ELRS 2.4G
-  Battery Connector: BT2.0
-  Battery Slot Size: 16.1*6.3mm
-  Recommended Battery: LAVA II 1S 480mAh/580mAh/680mAh
-  Flight Time (4.35V-3.3V): 5:00 (LAVA II 1S 580mAh) / 6:00 (LAVA II 1S 680mAh)
-  Weight: 41.50g
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "80mm"
+  FC: "Matrix 1S 3IN1 HD"
+  Frame: "Meteor75 Pro II Frame"
+  Motors: "Freestyle 1102 Motors (2026)"
+  Propellers: "GF 1811 3-blade"
+  VTX: "DJI O4 Wide Air Unit"
+  Camera: "DJI O4 Wide Camera"
+  Recommended Battery: "LAVA II 1S 580/680mAh"
+  Flight Time: "5:00 (580mAh) / 6:00 (680mAh)"
+  Weight: "41.50g"
+  Receiver: "DJI SBUS"
+  Canopy: "Canopy II for O4 Air Unit"
+  Battery Connector: "BT2.0"
+  Battery Slot Size: "16.1×6.3mm"
+  VTX Included: true
 skus:
 - sku_code: KiclRPJm5zSOKaBCjN-01
   attributes:
@@ -54,6 +64,13 @@ tags:
 ---
 
 # BETAFPV Meteor75 Pro II O4 DJI O4 Wide / SBUS
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `44067834921094`、厂家 SKU `01010051_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+
+
 
 ## 产品介绍
 

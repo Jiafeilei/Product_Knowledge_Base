@@ -4,12 +4,16 @@ sku_code: RC1-105
 brand: BETAFPV
 model: "P1 HD VRX (Nano)"
 variant: SKYZONE
-source_url: "https://betafpv.com/products/p1-hd-vrx-nano?variant=44080746692742"
+source_url: https://betafpv.com/products/p1-hd-vrx-nano?variant=44080746692742
 source_platform: brand
 collected_at: "2026-12-21T22:42:12+08:00"
 status: unverified
 category: Digital Video Receiver
 collected_by: Codex
+manufacturer_variant_id: '44080746692742'
+manufacturer_sku: '01160003_3'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
   Length: 100mm
   Width: 50mm
@@ -49,6 +53,14 @@ tags:
 <!-- oss-images-link:end -->
 
 # BETAFPV P1 HD VRX (Nano) — SKYZONE
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `44080746692742`、厂家 SKU `01160003_3`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 SKU 保留 `RC1-105`。
+- 保留既有用户指定兼容版本/Mode 2 范围，不新增未请求的非整机型号。
+
+
 
 ## 产品介绍
 

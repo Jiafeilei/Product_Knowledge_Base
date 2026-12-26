@@ -3,30 +3,37 @@ product_id: c3fmJ02ZfWLReJrURW
 brand: BETAFPV
 model: Pavo Pico II
 variant: O4 Wide / SBUS
-source_url: https://betafpv.com/products/pavo-pico-ii-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/pavo-pico-ii-brushless-whoop-quadcopter?variant=44225186562182
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '44225186562182'
+manufacturer_sku: '01010047_6'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Wheelbase: 80mm
-  Frame: Black Pavo Pico II Frame
-  Weight (PNP): 39.1g
-  Weight (without battery): 59.0g (O4 Wide) / 53.7g (O4)
-  RX: Serial ELRS, DJI SBUS
-  HD VTX Bracket: O4 Air Unit Bracket II
-  Compatible VTX: DJI O4, O4 Wide, O4 Pro
-  FC: F4 2-3S 20A AIO FC
-  Motor Connector: JST1.25-3Pin
-  Motor: LAVA 1102|14000KV
-  Prop: GF 45mm 3 Blade
-  Thrust-to-Weight Ratio: 6.35:1 (O4) / 6:1 (O4 Wide) / 4.88:1 (O4 Pro)
-  Recommended Battery: LAVA II 2S 580mAh 680mAH / LAVA 2S 450mAh / LAVA 2S 550mAh
-  Battery Connector: XT30
-  Flight Time: 6:30 (O4/2S 550mAh) / 6:10 (O4 Wide/2S 550mAh) / 5:40 (O4 Pro/2S 550mAh)
-  Filter Installation: '-'
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "80mm"
+  FC: "F4 2–3S 20A AIO FC"
+  Frame: "Pavo Pico II Frame"
+  Motors: "LAVA 1102 14000KV"
+  Propellers: "GF 45mm 3-blade"
+  VTX: "DJI O4 Wide"
+  Camera: "DJI O4 Wide Camera"
+  Recommended Battery: "LAVA 2S 550mAh"
+  Flight Time: "6:10"
+  Weight: "59.0g (O4 Wide)"
+  RX Version: "DJI SBUS"
+  Battery Connector: "XT30"
+  Battery Slot: "16×12.7mm"
+  VTX Included: true
 skus:
 - sku_code: c3fmJ02ZfWLReJrURW-01
   attributes:
@@ -66,6 +73,13 @@ tags:
 ---
 
 # BETAFPV Pavo Pico II O4 Wide / SBUS
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `44225186562182`、厂家 SKU `01010047_6`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+
+
 
 ## 产品介绍
 

@@ -3,23 +3,36 @@ product_id: vKQlbH2fWOPhJJTztr
 brand: BETAFPV
 model: Meteor85 Brushless Whoop Quadcopter (2022)
 variant: ELRS 2.4G
-source_url: https://betafpv.com/products/meteor85-brushless-whoop-quadcopter-2022
+source_url: https://betafpv.com/products/meteor85-brushless-whoop-quadcopter-2022?variant=40020829896838
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+sku_code: null # 内部 RC1 SKU 待匹配
+manufacturer_variant_id: '40020829896838'
+manufacturer_sku: '01010024_1'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  FC&ESC: F4 1-2S 12A FC (2022)
-  VTX: M03 Analog VTX
-  Camera: Caddx Ant Camera or RunCam Nano 4
-  Props: Gemfan 2015 2-Blade
-  Canopy: New micro canopy
-  Frame: New Meteor85 frame
-  Battery: LAVA 2S 450mAh 75C Battery
-  Tilt: 0 ° -45°
-  Flight time: 7 mins (stable flying)
+  Length: null # 待实测/内部物流表校准
+  Width: null # 待实测/内部物流表校准
+  Height: null # 待实测/内部物流表校准
+  Shipping Package Weight: null # 待实测/内部物流表校准
+  Wheelbase: "85mm"
+  FC: "F4 1–2S 12A FC"
+  Frame: "Meteor85 Frame"
+  Motors: "1103 11000KV"
+  Propellers: "Gemfan 2015 2-blade"
+  VTX: "M03 25–350mW"
+  Camera: "Caddx Ant / RunCam Nano4"
+  Recommended Battery: "LAVA 2S 450mAh 75C"
+  Flight Time: "7 min"
+  Weight: "43.85g (without battery)"
+  Receiver: "ELRS 2.4G"
+  Camera Tilt: "0–45°"
+  Canopy: "Micro Canopy for HD Camera"
 skus:
 - sku_code: vKQlbH2fWOPhJJTztr-01
   attributes:
@@ -42,6 +55,13 @@ tags:
 ---
 
 # BETAFPV Meteor85 Brushless Whoop Quadcopter (2022) ELRS 2.4G
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `40020829896838`、厂家 SKU `01010024_1`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+
+
 
 ## 产品介绍
 

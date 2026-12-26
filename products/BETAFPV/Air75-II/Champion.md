@@ -4,33 +4,38 @@ sku_code: RC1-8
 brand: BETAFPV
 model: Air75 II
 variant: Champion
-source_url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter?variant=43035827011718
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
 status: unverified
 category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
+manufacturer_variant_id: '43035827011718'
+manufacturer_sku: '01010050_1'
+official_verified_at: '2026-12-26'
+official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
   Length: 130mm 
   Width: 130mm
   Height: 70mm
   Shipping Package Weight: 200g
-  Antenna: Whip
-  Frame: Air75 II
-  Wheelbase: 75mm
-  Canopy: Air II Canopy
-  FC: Matrix 1S 5IN1 II
-  ESC: 1S 12A
-  VTX: Onboard 5.8G 25mw~400mw
-  RX: Onboard Serial ELRS 2.4G
-  Camera: C03
-  Props: GF 1614 3-B
-  Motors: Champion 0802 (28000KV) - dual-ball bearings
-  Motor Connection: Soldering
-  Flight Time (with LAVA II 1S 480mAh Batt): '6:50'
-  Battery Connector: BT2.0 U Cable Pigtail
-  Recommended Battery: LAVA II 1S 480mAh/580mAh
+  Weight: "20.2g"
+  Frame: "Air75 II"
+  Antenna: "Whip"
+  Wheelbase: "75mm"
+  Canopy: "Air II Canopy"
+  FC: "Matrix 1S 5IN1 II"
+  ESC: "1S 12A (18A peak)"
+  VTX: "Onboard 5.8GHz 25–400mW"
+  RX: "Onboard Serial ELRS 2.4G"
+  Camera: "C03"
+  Motors: "Champion 0802 (28000KV) - dual-ball bearings"
+  Motor Connection: "Soldering"
+  Props: "GF 1614 3-B"
+  Flight Time (with LAVA II 1S 480mAh Batt): "6:50"
+  Battery Connector: "BT2.0 U Cable Pigtail"
+  Recommended Battery: "LAVA II 1S 480mAh/580mAh"
 sources:
 - type: official
   url: https://betafpv.com/products/air75-ii-brushless-whoop-quadcopter
@@ -43,6 +48,13 @@ tags:
 ---
 
 # BETAFPV Air75 II Champion
+
+## 官网校验记录（2026-12-26）
+
+- 已对照官网商品页核对型号、厂家变体 ID `43035827011718`、厂家 SKU `01010050_1`及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 SKU 保留 `RC1-8`。
+
+
 
 ## 产品介绍
 
