@@ -4,18 +4,22 @@ sku_code: RC1-122
 brand: BETAFPV
 model: Meteor65 Pro II
 variant: Quadcopter
-source_url: https://betafpv.com/products/meteor65-pro-ii-brushless-whoop-quadcopter
+source_url: https://betafpv.com/products/meteor65-pro-ii-brushless-whoop-quadcopter?variant=44347770863750
+manufacturer_variant_id: '44347770863750'
+manufacturer_sku: '01010055_1'
 source_platform: brand
 collected_at: '2026-11-14T12:15:44+08:00'
-status: unverified
+status: verified
 category: Brushless Quad
 collected_by: workbuddy
-confidence: 0.6
+confidence: 1.0
+verified_at: '2026-12-26'
+verification_source: BETAFPV official product page
 specifications:
-  Length: 150mm 
-  Width: 150mm
-  Height: 70mm
-  Shipping Package Weight: 200g
+  Length: null # 包装长，官网未提供
+  Width: null # 包装宽，官网未提供
+  Height: null # 包装高，官网未提供
+  Shipping Package Weight: 200g # 官网变体商品数据 weight=200g，不代表实测毛重
   Wheelbase: 70mm
   Frame: Meteor65 Pro II Frame
   FC: Matrix 1S 5IN1 II (Bluejay 1S 12A)
@@ -31,12 +35,24 @@ specifications:
   Flight Time (4.35V-3.3V): 5:50 (LAVA II 1S 480mAh)
   Thrust-to-Weight Ratio: 5.17:1 (LAVA II 1S 480mAh)
   Weight: 22.60g
+  Camera FOV: 173°
+  ESC Continuous Current: 12A
+  ESC Peak Current: 18A
+  Battery Included: false # 官方单机包装清单无电池，非套餐
 tags:
 - brushless whoop drone
 - meteor whoop
 ---
 
 # BETAFPV Meteor65 Pro II Quadcopter
+
+## 校验说明（2026-12-26）
+
+- 本文件只对应已组装的 Quadcopter 版本（官网变体 ID `44347770863750`，厂商 SKU `01010055_1`），不是 Developer Kit；后者的清单仅作为版本区分参考。
+- 飞机净重 22.60g，轴距 70mm，续航 5:50 为官方指定 480mAh 电池下的参考值，不能当作包装重量或保证续航。
+- 官网商品变体的 `weight=200` 以克为单位，是商城商品物流字段，**不能据此确认实际发货毛重**；包装长宽高官网未提供，原 150×150×70mm 没有可验证依据，已改为 null，须实测。
+- 官网单机包装清单没有电池，不应把推荐电池写成随箱标配。此处保留英文官网技术术语供产品事实库使用；俄罗斯平台的合规判断应单独进行，不得用改写名称规避监管。
+- 原文附带的 `usechatgpt init success` 为无关抓取噪声，已删除。
 
 ## 产品介绍
 
@@ -181,7 +197,7 @@ Meteor65 Pro II Developer Kit
 
 - 5 * Shock-absorbing Balls
 
-- 5 * M1.4*4 Countersunk Tapping Screws
+- 5 * M1.4*6 Philips Flat Head Screws
 
 - 5 * M1.4*4 Flat Head Tapping Screws
 
@@ -194,8 +210,6 @@ Meteor65 Pro II Developer Kit
 - 1 * Cross Screwdriver
 
 - 1 * User Manual
-
-usechatgpt init success
 
 ## 技术参数
 
