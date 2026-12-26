@@ -11,6 +11,10 @@ category: Brushless Quad
 collected_by: workbuddy
 confidence: 0.6
 specifications:
+  Length: null # 物流包裹字段待测量或飞书校准，不得以机身尺寸/净重代替
+  Width: null # 物流包裹字段待测量或飞书校准，不得以机身尺寸/净重代替
+  Height: null # 物流包裹字段待测量或飞书校准，不得以机身尺寸/净重代替
+  Shipping Package Weight: null # 物流包裹字段待测量或飞书校准，不得以机身尺寸/净重代替
   VTX: P1 Air Unit HD VTX
   VTX Power & Range: 200mW and range above 400m
   Camera: P1 VTX camera ( 1/2.9" CMOS )
