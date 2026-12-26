@@ -14,7 +14,7 @@ specifications:
   Length: 100mm
   Width: 50mm
   Height: 50mm
-  Shipping Package Weight: 100g
+  Shipping Package Weight: 80g # 内部物流表，2026-12-26 核对
   Protocol: ArtLynk
   Dimensions (antenna excluded): "32 × 64 × 36 mm"
   Weight (antenna excluded): "33 g"
@@ -84,7 +84,9 @@ The SKYZONE edition of the P1 HD VRX (Nano) receives digital video from compatib
 | 店铺确认项目 | RC1-105 |
 |---|---|
 | 包装尺寸（长 × 宽 × 高） | 100 × 50 × 50 mm |
-| 发货毛重（含包装） | 100 g |
+| 发货毛重（含包装） | 80 g |
+
+物流重量以内部物流表 2026-12-26 核对的 RC1-105 记录为准。
 
 ## 兼容性
 
