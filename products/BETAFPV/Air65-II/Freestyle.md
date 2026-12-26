@@ -11,6 +11,7 @@ collected_at: '2026-11-07T03:17:31+08:00'
 status: unverified
 confidence: 0.95
 specifications:
+  Shipping Package Weight: null # 物流包裹字段待测量或飞书校准，不得以机身尺寸/净重代替
   Length: 90 mm
   Width: 90 mm
   Height: 40 mm
