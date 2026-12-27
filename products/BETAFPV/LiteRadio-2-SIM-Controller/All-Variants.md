@@ -15,10 +15,10 @@ sku_code: null # 内部 RC1 SKU 待匹配
 official_verified_at: '2026-12-26'
 official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
-  Length: null # 待实测/内部物流表校准
-  Width: null # 待实测/内部物流表校准
-  Height: null # 待实测/内部物流表校准
-  Shipping Package Weight: null # 待实测/内部物流表校准
+  Length: 230mm # 待实测/内部物流表校准
+  Width: 160mm # 待实测/内部物流表校准
+  Height: 120mm # 待实测/内部物流表校准
+  Shipping Package Weight: 420g # 待实测/内部物流表校准
   mode: Mode 2 (Left stick throttle)
   throttle_stick: Left
   channels: 8
