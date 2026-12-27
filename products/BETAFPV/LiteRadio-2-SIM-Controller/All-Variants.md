@@ -1,5 +1,8 @@
 ---
 product_id: sSEARbudVadDKK6q1S
+sku_code: RC1-144
+Mode: Mode 2 (Left stick throttle)
+Color: Light Gray
 brand: BETAFPV
 model: LiteRadio 2 SIM Controller
 variant: Mode 2 (Left stick throttle)
@@ -33,12 +36,6 @@ specifications:
   connectivity_modes: [Joystick, Xbox, Dongle]
   supported_systems: [Windows, macOS, Android]
 skus:
-  - sku_code: sSEARbudVadDKK6q1S-01
-    manufacturer_sku: '01080013_1'
-    official_variant_id: '42331089371270'
-    attributes:
-      Mode: Mode 2 (Left stick throttle)
-      Color: Light Gray
   - sku_code: sSEARbudVadDKK6q1S-02
     manufacturer_sku: '01080013_3'
     official_variant_id: '42331716386950'
