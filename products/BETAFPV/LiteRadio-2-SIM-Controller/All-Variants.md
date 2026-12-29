@@ -1,6 +1,8 @@
 ---
 product_id: sSEARbudVadDKK6q1S
-sku_code: RC1-144
+sku_code: RC1-144 # 仅限浅灰色，见灰色.md
+record_type: variant_summary
+package_scope: Light Gray
 Mode: Mode 2 (Left stick throttle)
 Color: Light Gray
 brand: BETAFPV
@@ -14,8 +16,7 @@ status: verified
 category: USB Simulator Controller
 collected_by: workbuddy
 confidence: 1.0
-sku_code: null # 内部 RC1 SKU 待匹配
-official_verified_at: '2026-12-26'
+official_verified_at: '2026-12-30'
 official_verification_scope: 'model, manufacturer variant and core technical specifications; internal logistics not reverified'
 specifications:
   Length: 230mm # 待实测/内部物流表校准
@@ -78,7 +79,7 @@ tags: [literadio, simulator, mode2, usb]
 ## 官网校验记录（2026-12-26）
 
 - 已对照官网商品页核对型号与既有 Mode 2 范围及核心规格。本文开头 `specifications` 为本次校准后的版本专属参数；下方历史产品介绍可能包含同系列其他版本、旧批次或参考数据，不应视作本 SKU 的标配。
-- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。内部 RC1 SKU 尚未唯一匹配，不使用旧自动生成编号冒充内部 SKU。
+- 包装长、宽、高及物流包裹重量已有值原样保留；缺项留空。官网机身重量、轴距、商城 weight 均不能代替实际发货包裹重量。浅灰色对应内部 SKU `RC1-144`，其余颜色的内部编号待确认。
 - 保留既有用户指定兼容版本/Mode 2 范围，不新增未请求的非整机型号。
 
 
@@ -108,9 +109,11 @@ tags: [literadio, simulator, mode2, usb]
 | 官网介绍的系统 | Windows / macOS / Android |
 | 机身颜色 | Light Gray / Crimson Red / Lime Green / Dark Blue / Light Cyan / Pink |
 
-**重量说明：**官网规格表给出的设备重量为约 150 g；官网店铺变体的结构化数据另有 `weight: 340`（克），不能直接视为设备净重或确认后的整套物流毛重。发货包装尺寸及实际包装毛重尚无可核实的官方数据，需实测后再填写物流字段。
+设备重约 150 g。浅灰色 RC1-144 的包装尺寸 230 × 160 × 120 mm、包裹毛重 420 g 沿用原记录，未重新称量。其他颜色的发货数据待核对。
 
 ## Mode 2 型号与颜色 SKU
+
+[浅灰色 RC1-144](灰色.md) 单独建档，以下为六色对照表。本文件的 `skus` 仅存放其余五色，包装数据和顶部内部编号仅适用于浅灰色。
 
 | 颜色 | 原知识库内部 SKU | BETAFPV 官网 SKU | 官网 Variant ID |
 | --- | --- | --- | --- |
@@ -166,7 +169,7 @@ tags: [literadio, simulator, mode2, usb]
 ## 资料范围与校验说明
 
 - 核对依据：BETAFPV 官方商品页 https://betafpv.com/products/literadio-2-sim-controller
-- 资料核对日期：2026-12-24。
+- 原始资料核对日期为 2026-12-24，2026-12-30 复核官网变体。
 - 本知识库文件仅覆盖 Mode 2 六种颜色；不包含其他控制摇杆布局。
 - 原文件中留空的 `specifications` 已按官网填写，删除了“来源页未提供规格表”的错误说明。
 - 官网的商城 SKU、设备重量和物流数据分别保存，不将页面隐含运输重量当成设备净重。
