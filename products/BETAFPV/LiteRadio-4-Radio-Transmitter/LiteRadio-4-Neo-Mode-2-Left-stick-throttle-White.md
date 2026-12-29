@@ -14,10 +14,10 @@ collected_by: ChatGPT
 status: unverified
 category: "Radio Transmitter"
 specifications:
-  Length: null # 包装长 (mm)
-  Width: null # 包装宽 (mm)
-  Height: null # 包装高 (mm)
-  Shipping Package Weight: null # 发货毛重 (g)
+  Length: 250mm # 包装长 (mm)
+  Width: 150mm # 包装宽 (mm)
+  Height: 80mm # 包装高 (mm)
+  Shipping Package Weight: 600g # 发货毛重 (g)
   Channels: 10
   Gimbal: "Potentiometer"
   Protocol: "ExpressLRS 2.4G"
