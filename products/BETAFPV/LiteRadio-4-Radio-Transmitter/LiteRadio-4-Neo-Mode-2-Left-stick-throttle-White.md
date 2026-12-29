@@ -1,6 +1,6 @@
 ---
 product_id: "GnQ0CJs74Suf93X4rK"
-sku_code: null
+sku_code: RC1-136
 brand: "BETAFPV"
 model: "LiteRadio 4 Radio Transmitter"
 variant: "LiteRadio 4 Neo / Mode 2 (Left stick throttle) / White"
