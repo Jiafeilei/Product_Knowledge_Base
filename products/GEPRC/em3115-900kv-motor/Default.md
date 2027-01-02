@@ -1,0 +1,92 @@
+---
+product_id: TPq3N5QvEuFNvwyiYI
+sku_code: null
+manufacturer_sku: GP106124
+brand: GEPRC
+model: EM3115 900KV Motor
+variant: Standard
+source_url: https://geprc.com/product/geprc-em3115-900kv-motor/
+source_platform: brand
+source_store: GEPRC
+source_product_id: '85424'
+collected_at: '2027-01-02T21:43:32+08:00'
+status: unverified
+category: Motors
+collected_by: ChatGPT
+specifications:
+  Length: null # 包装长 (mm)
+  Width: null # 包装宽 (mm)
+  Height: null # 包装高 (mm)
+  Shipping Package Weight: null # 物流包裹毛重 (g)
+  Model: EM3115 900KV Motor
+  Max Watt: 1620W
+  Peak current: 65A
+  Interphase resistance: 46mΩ
+  Propeller: 8-10inch Propeller
+  Magnet: N52H
+  Bearing type: NSK/NMB
+  Configuration: 12N14P
+  Dimension: φ37.5mmx30mm
+  Shaft Diameter: φ5mm
+  Shaft Protruding Length: 16mm
+  Mounting holes: 19mmx19mm
+  Lead: 310mm/18AWG
+  ESC: 60A-80A
+  Input Volts: 25.2V（6S LiPo)
+  Winding: Single strand copper winding
+  Weight: 115g(included wire)
+  Suitable for: 8-10 inch long range FPV
+skus:
+- sku_code: TPq3N5QvEuFNvwyiYI-01
+  manufacturer_sku: GP106124
+  attributes:
+    model: GEPRC EM3115 900KV Motor
+sources:
+- type: official
+  url: https://geprc.com/product/geprc-em3115-900kv-motor/
+images: []
+tags:
+- GEPRC
+- EM Series
+- Motors
+---
+
+# GEPRC EM3115 900KV Motor
+
+## 产品介绍
+
+电机 · 官网货号 GP106124
+\nWeight 115g(included wire)
+
+## 技术参数
+
+| 参数 | 官网标注 |
+| --- | --- |
+| Model | EM3115 900KV Motor |
+| Max Watt | 1620W |
+| Peak current | 65A |
+| Interphase resistance | 46mΩ |
+| Propeller | 8-10inch Propeller |
+| Magnet | N52H |
+| Bearing type | NSK/NMB |
+| Configuration | 12N14P |
+| Dimension | φ37.5mmx30mm |
+| Shaft Diameter | φ5mm |
+| Shaft Protruding Length | 16mm |
+| Mounting holes | 19mmx19mm |
+| Lead | 310mm/18AWG |
+| ESC | 60A-80A |
+| Input Volts | 25.2V（6S LiPo) |
+| Winding | Single strand copper winding |
+| Weight | 115g(included wire) |
+| Suitable for | 8-10 inch long range FPV |
+
+## 包装清单
+
+- 1 x EM3115 motor
+- 4 x M3\*11 round head screws
+- 1 x M5 anti-slip nut
+
+## 官方资料
+
+[GEPRC 商品页](https://geprc.com/product/geprc-em3115-900kv-motor/)

@@ -1,0 +1,68 @@
+---
+product_id: 4iqZsbBQj5Efx3ex6L
+sku_code: null
+manufacturer_sku: GP108357
+brand: GEPRC
+model: TAKER H60 MINI AM32 60A 4IN1 ESC
+variant: Standard
+source_url: https://geprc.com/product/geprc-taker-h60-mini-am32-60a-4in1-esc/
+source_platform: brand
+source_store: GEPRC
+source_product_id: '156224'
+collected_at: '2027-01-02T21:43:32+08:00'
+status: unverified
+category: ESC
+collected_by: ChatGPT
+specifications:
+  Length: null # 包装长 (mm)
+  Width: null # 包装宽 (mm)
+  Height: null # 包装高 (mm)
+  Shipping Package Weight: null # 物流包裹毛重 (g)
+  ESC Model: TAKER H60 MINI AM32 60A 4IN1 ESC
+  Input Voltage: 3–8S LiPo
+  Continuous Current: 60A
+  Burst Current: 65A (5s)
+  Protocol: DShot150/300/600
+  ESC Dimensions: 43×36mm
+  Weight: 17g (with aluminum heat sink)
+  Mounting: 20×20mm
+  Firmware: AM32_GEPRC_4IN1_F421
+skus:
+- sku_code: 4iqZsbBQj5Efx3ex6L-01
+  manufacturer_sku: GP108357
+  attributes:
+    model: GEPRC TAKER H60 MINI AM32 60A 4IN1 ESC
+sources:
+- type: official
+  url: https://geprc.com/product/geprc-taker-h60-mini-am32-60a-4in1-esc/
+images: []
+tags:
+- GEPRC
+- Electronics
+- ESC
+---
+
+# GEPRC TAKER H60 MINI AM32 60A 4IN1 ESC
+
+## 产品介绍
+
+电调 · 官网货号 GP108357
+\nInput Voltage 3–8S LiPo · Weight 17g (with aluminum heat sink)
+
+## 技术参数
+
+| 参数 | 官网标注 |
+| --- | --- |
+| ESC Model | TAKER H60 MINI AM32 60A 4IN1 ESC |
+| Input Voltage | 3–8S LiPo |
+| Continuous Current | 60A |
+| Burst Current | 65A (5s) |
+| Protocol | DShot150/300/600 |
+| ESC Dimensions | 43×36mm |
+| Weight | 17g (with aluminum heat sink) |
+| Mounting | 20×20mm |
+| Firmware | AM32_GEPRC_4IN1_F421 |
+
+## 官方资料
+
+[GEPRC 商品页](https://geprc.com/product/geprc-taker-h60-mini-am32-60a-4in1-esc/)
